@@ -187,6 +187,17 @@ func _physics_process(_delta: float) -> void:
 				get_node("../../Page8/PageTurnAnim").show()
 				get_node("../../Page8/PageTurnAnim").play("PageTurn")
 				get_node("../../Page8/PageTurnAnim/AnimationPlayer").play("move_anim_left")
+		elif page == 16:
+			if !recto:
+				get_node("../../Page9/PageTurnAnim2").flip_h = false
+				get_node("../../Page9/PageTurnAnim2").show()
+				get_node("../../Page9/PageTurnAnim2").play("PageTurn2")
+				get_node("../../Page9/PageTurnAnim2/AnimationPlayer2").play("move_anim_right_2")
+			else:
+				get_node("../../Page9/PageTurnAnim2").flip_h = true
+				get_node("../../Page9/PageTurnAnim2").show()
+				get_node("../../Page9/PageTurnAnim2").play("PageTurn2")
+				get_node("../../Page9/PageTurnAnim2/AnimationPlayer2").play("move_anim_left_2")
 
 func _on_animation_finished() -> void:
 	hide() # Recache quand l'anim est terminée
@@ -201,6 +212,7 @@ func _on_page_turn_anim_2_animation_finished() -> void:
 	get_node("../../Page6/PageTurnAnim2").hide()
 	get_node("../../Page7/PageTurnAnim2").hide()
 	get_node("../../Page8/PageTurnAnim2").hide()
+	get_node("../../Page9/PageTurnAnim2").hide()
 
 func _move_anim():
 	page += 1
