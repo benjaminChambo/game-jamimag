@@ -36,10 +36,8 @@
 [ext_resource type="PackedScene" uid="uid://b6yv13s0eydv6" path="res://Scènes/plateforme.tscn" id="23_cpo65"]
 [ext_resource type="Script" uid="uid://brlgm03jv5wto" path="res://scripts/levels/generique.gd" id="27_4fpbf"]
 [ext_resource type="PackedScene" uid="uid://bghf1gykm28ba" path="res://Scènes/killzone.tscn" id="27_i0y3o"]
-[ext_resource type="Script" uid="uid://dlrji1w3xjkio" path="res://scripts/levels/last_change_cam.gd" id="27_o4buj"]
 [ext_resource type="AudioStream" uid="uid://4drn5jpva6hv" path="res://godot_tile_assets/HappySong.wav" id="28_2u3xq"]
 [ext_resource type="Script" uid="uid://dsbrvja8c710p" path="res://scripts/levels/dessin.gd" id="28_kqgj7"]
-[ext_resource type="Script" uid="uid://dnc50lvhr5ywj" path="res://Scènes/last_barrier.gd" id="28_q5epn"]
 [ext_resource type="Texture2D" uid="uid://b7w3br1kcwtsm" path="res://design/Le dernier dessin.png" id="29_kqgj7"]
 [ext_resource type="Texture2D" uid="uid://deq5qlasvn56m" path="res://design/Cam/aquatique/tortue_marine.png" id="31_ha7xk"]
 [ext_resource type="Script" uid="uid://dos13877lbktc" path="res://scripts/objets/cold_sprite.gd" id="32_4rham"]
@@ -3011,10 +3009,10 @@ position = Vector2(1828, -3292)
 [node name="Spike_killzone19" parent="Page7" unique_id=936492077 instance=ExtResource("56_0unok")]
 position = Vector2(2205, -3292)
 
-[node name="Page8" parent="." unique_id=1305845210 instance=ExtResource("2_l22gy")]
-position = Vector2(50884, -2111)
+[node name="Page7bis" parent="." unique_id=1160150454 instance=ExtResource("2_l22gy")]
+position = Vector2(50886, -2123)
 
-[node name="PageTurnAnim" type="AnimatedSprite2D" parent="Page8" unique_id=767983257]
+[node name="PageTurnAnim" type="AnimatedSprite2D" parent="Page7bis" unique_id=942034310]
 z_index = -1
 position = Vector2(-2598, -2813)
 scale = Vector2(8.582316, 3.6867337)
@@ -3022,10 +3020,10 @@ sprite_frames = SubResource("SpriteFrames_d7522")
 animation = &"PageTurn"
 script = ExtResource("3_2ru4x")
 
-[node name="AnimationPlayer" type="AnimationPlayer" parent="Page8/PageTurnAnim" unique_id=620197863]
+[node name="AnimationPlayer" type="AnimationPlayer" parent="Page7bis/PageTurnAnim" unique_id=1169233691]
 libraries/ = SubResource("AnimationLibrary_2ru4x")
 
-[node name="PageTurnAnim2" type="AnimatedSprite2D" parent="Page8" unique_id=1029942868]
+[node name="PageTurnAnim2" type="AnimatedSprite2D" parent="Page7bis" unique_id=1665103654]
 z_index = -1
 position = Vector2(-6067, -2813)
 scale = Vector2(8.58, 3.68)
@@ -3034,103 +3032,124 @@ animation = &"PageTurn2"
 frame = 11
 frame_progress = 1.0
 
-[node name="AnimationPlayer2" type="AnimationPlayer" parent="Page8/PageTurnAnim2" unique_id=667960889]
+[node name="AnimationPlayer2" type="AnimationPlayer" parent="Page7bis/PageTurnAnim2" unique_id=376561936]
 libraries/ = SubResource("AnimationLibrary_lifao")
 
-[node name="TML_froid" type="TileMapLayer" parent="Page8" unique_id=1747931165]
+[node name="TML_froid" type="TileMapLayer" parent="Page7bis" unique_id=1651363245]
 z_index = 1
 tile_set = SubResource("TileSet_um2sp")
 
-[node name="FondFroid8" type="Sprite2D" parent="Page8/TML_froid" unique_id=1973152783]
+[node name="FondFroid7" type="Sprite2D" parent="Page7bis/TML_froid" unique_id=871029525]
 z_index = -2
 position = Vector2(-2616, -2819)
 scale = Vector2(8.704296, 3.6850557)
 texture = ExtResource("3_i0y3o")
 
-[node name="TML_chaud" type="TileMapLayer" parent="Page8" unique_id=224827893]
+[node name="TML_chaud" type="TileMapLayer" parent="Page7bis" unique_id=626826047]
 z_index = 1
-tile_map_data = PackedByteArray("AADX/8z/BQABAAAAAADY/8z/BQABAAAAAADZ/8z/BQABAAAAAADa/8z/BQABAAAAAADb/8z/BQABAAAAAADc/8z/BQABAAAAAADd/8z/BQABAAAAAADe/8z/BQABAAAAAADf/8z/BQABAAAAAADg/8z/BQACAAEAAADh/83/BQACAAEAAADi/87/BQACAAEAAADj/8//BQACAAEAAADk/9D/BQACAAEAAADl/9H/BQACAAEAAADm/9L/BQACAAEAAADn/9P/BQABAAAAAADo/9P/BQABAAAAAADp/9P/BQABAAAAAADq/9P/BQABAAAAAADr/9P/BQABAAAAAADs/9P/BQABAAAAAADt/9P/BQABAAAAAADu/9P/BQABAAAAAADv/9P/BQABAAAAAADw/9T/BQAEAAAAAADw/9P/BQACAAEAAADx/9T/BQACAAEAAADy/9X/BQACAAEAAADz/9b/BQACAAEAAAD0/9f/BQACAAEAAAD1/9j/BQACAAEAAAD2/9n/BQACAAEAAAD3/9r/BQACAAEAAAD4/9v/BQACAAEAAAD5/9z/BQACAAEAAAD6/93/BQACAAEAAAD7/97/BQACAAEAAADx/9X/BQAEAAAAAADy/9b/BQAEAAAAAADz/9f/BQAEAAAAAAD0/9j/BQAEAAAAAAD1/9n/BQAEAAAAAAD2/9r/BQAEAAAAAAD3/9v/BQAEAAAAAAD4/9z/BQAEAAAAAAD5/93/BQAEAAAAAAD6/97/BQAEAAAAAADg/83/BQAEAAAAAADh/87/BQAEAAAAAADi/8//BQAEAAAAAADj/9D/BQAEAAAAAADk/9H/BQAEAAAAAADl/9L/BQAEAAAAAADm/9P/BQAEAAAAAADX/83/BQAEAAAAAADX/87/BQAEAAAAAADX/8//BQAEAAAAAADX/9D/BQAEAAAAAADX/9H/BQAEAAAAAADX/9L/BQAEAAAAAADX/9P/BQAEAAAAAADX/9T/BQAEAAAAAADX/9X/BQAEAAAAAADX/9b/BQAEAAAAAADX/9f/BQAEAAAAAADX/9j/BQAEAAAAAADX/9n/BQAEAAAAAADX/9r/BQAEAAAAAADX/9v/BQAEAAAAAADX/9z/BQAEAAAAAADX/93/BQAEAAAAAADX/97/BQAEAAAAAADX/9//BQAEAAAAAADX/+D/BQAEAAAAAADX/+H/BQAEAAAAAADY/+H/BQAEAAAAAADZ/+H/BQAEAAAAAADa/+H/BQAEAAAAAADb/+H/BQAEAAAAAADc/+H/BQAEAAAAAADd/+H/BQAEAAAAAADe/+H/BQAEAAAAAADf/+H/BQAEAAAAAADg/+H/BQAEAAAAAADh/+H/BQAEAAAAAADi/+H/BQAEAAAAAADj/+H/BQAEAAAAAADk/+H/BQAEAAAAAADl/+H/BQAEAAAAAADm/+H/BQAEAAAAAADn/+H/BQAEAAAAAADo/+H/BQAEAAAAAADp/+H/BQAEAAAAAADq/+H/BQAEAAAAAADr/+H/BQAEAAAAAADs/+H/BQAEAAAAAADt/+H/BQAEAAAAAADu/+H/BQAEAAAAAADv/+H/BQAEAAAAAADw/+H/BQAEAAAAAADx/+H/BQAEAAAAAADy/+H/BQAEAAAAAADz/+H/BQAEAAAAAAD0/+H/BQAEAAAAAAD1/+H/BQAEAAAAAAD2/+H/BQAEAAAAAAD3/+H/BQAEAAAAAAD4/+H/BQAEAAAAAAD5/+H/BQAEAAAAAAD6/+H/BQAEAAAAAAD7/+H/BQAEAAAAAAD8/+H/BQAEAAAAAAD9/+H/BQAEAAAAAAD+/+H/BQAEAAAAAAD//+H/BQAEAAAAAAAAAOH/BQAEAAAAAAABAOH/BQAEAAAAAAACAOH/BQAEAAAAAAADAOH/BQAEAAAAAAAEAOH/BQAEAAAAAAAFAOH/BQAEAAAAAAAGAOH/BQAEAAAAAAAHAOH/BQAEAAAAAAAIAOH/BQAEAAAAAAAJAOH/BQAEAAAAAAAKAOH/BQAEAAAAAAALAOH/BQAEAAAAAAAMAOH/BQAEAAAAAAD8/9//BQABAAAAAAD9/9//BQABAAAAAAD+/9//BQABAAAAAAD//9//BQABAAAAAAAAAN//BQABAAAAAAABAN//BQABAAAAAAACAN//BQABAAAAAAADAN//BQABAAAAAAAEAN//BQABAAAAAAAFAN//BQABAAAAAAAGAN//BQABAAAAAAAHAN//BQABAAAAAAAIAN//BQABAAAAAAAJAN//BQABAAAAAAAKAN//BQABAAAAAAALAN//BQABAAAAAAAMAN//BQABAAAAAAAMAOD/BQAEAAAAAADg/9z/BQAEAAAAAADg/9v/BQAEAAAAAADg/9r/BQAEAAAAAADg/9n/BQAEAAAAAADg/9j/BQAEAAAAAADg/9f/BQAEAAAAAADg/9b/BQAEAAAAAADg/9X/BQAEAAAAAADg/9T/BQAEAAAAAADg/9P/BQAEAAAAAADg/9L/BQAEAAAAAADg/9H/BQAEAAAAAADg/9D/BQAEAAAAAADg/8//BQAEAAAAAADg/87/BQAEAAAAAADf/87/BQAEAAAAAADf/83/BQAEAAAAAADe/83/BQAEAAAAAADd/83/BQAEAAAAAADc/83/BQAEAAAAAADb/83/BQAEAAAAAADa/83/BQAEAAAAAADZ/83/BQAEAAAAAADY/83/BQAEAAAAAADY/87/BQAEAAAAAADY/8//BQAEAAAAAADY/9D/BQAEAAAAAADY/9H/BQAEAAAAAADY/9L/BQAEAAAAAADY/9P/BQAEAAAAAADY/9T/BQAEAAAAAADY/9X/BQAEAAAAAADY/9b/BQAEAAAAAADY/9f/BQAEAAAAAADY/9j/BQAEAAAAAADY/9n/BQAEAAAAAADY/9r/BQAEAAAAAADY/9v/BQAEAAAAAADY/9z/BQAEAAAAAADY/93/BQAEAAAAAADY/97/BQAEAAAAAADY/9//BQAEAAAAAADY/+D/BQAEAAAAAADZ/+D/BQAEAAAAAADZ/9//BQAEAAAAAADZ/97/BQAEAAAAAADZ/93/BQAEAAAAAADZ/9z/BQAEAAAAAADZ/9v/BQAEAAAAAADZ/9r/BQAEAAAAAADZ/9n/BQAEAAAAAADZ/9j/BQAEAAAAAADZ/9f/BQAEAAAAAADZ/9b/BQAEAAAAAADZ/9X/BQAEAAAAAADZ/9T/BQAEAAAAAADZ/9P/BQAEAAAAAADZ/9L/BQAEAAAAAADZ/9H/BQAEAAAAAADZ/9D/BQAEAAAAAADZ/8//BQAEAAAAAADZ/87/BQAEAAAAAADa/87/BQAEAAAAAADa/8//BQAEAAAAAADa/9D/BQAEAAAAAADa/9H/BQAEAAAAAADa/9L/BQAEAAAAAADa/9P/BQAEAAAAAADa/9T/BQAEAAAAAADa/9X/BQAEAAAAAADa/9b/BQAEAAAAAADa/9f/BQAEAAAAAADa/9j/BQAEAAAAAADa/9n/BQAEAAAAAADa/9r/BQAEAAAAAADa/9v/BQAEAAAAAADa/9z/BQAEAAAAAADa/93/BQAEAAAAAADa/97/BQAEAAAAAADa/9//BQAEAAAAAADa/+D/BQAEAAAAAADb/+D/BQAEAAAAAADb/9//BQAEAAAAAADb/97/BQAEAAAAAADb/93/BQAEAAAAAADb/9z/BQAEAAAAAADb/9v/BQAEAAAAAADb/9r/BQAEAAAAAADb/9n/BQAEAAAAAADb/9j/BQAEAAAAAADb/9f/BQAEAAAAAADb/9b/BQAEAAAAAADb/9X/BQAEAAAAAADb/9T/BQAEAAAAAADb/9P/BQAEAAAAAADb/9L/BQAEAAAAAADb/9H/BQAEAAAAAADb/9D/BQAEAAAAAADb/8//BQAEAAAAAADb/87/BQAEAAAAAADc/87/BQAEAAAAAADc/8//BQAEAAAAAADc/9D/BQAEAAAAAADc/9H/BQAEAAAAAADc/9L/BQAEAAAAAADc/9P/BQAEAAAAAADc/9T/BQAEAAAAAADc/9X/BQAEAAAAAADc/9b/BQAEAAAAAADc/9f/BQAEAAAAAADc/9j/BQAEAAAAAADc/9n/BQAEAAAAAADc/9r/BQAEAAAAAADc/9v/BQAEAAAAAADc/9z/BQAEAAAAAADc/93/BQAEAAAAAADc/97/BQAEAAAAAADc/9//BQAEAAAAAADc/+D/BQAEAAAAAADd/+D/BQAEAAAAAADd/9//BQAEAAAAAADd/97/BQAEAAAAAADd/93/BQAEAAAAAADd/9z/BQAEAAAAAADd/9v/BQAEAAAAAADd/9r/BQAEAAAAAADd/9n/BQAEAAAAAADd/9j/BQAEAAAAAADd/9f/BQAEAAAAAADd/9b/BQAEAAAAAADd/9X/BQAEAAAAAADd/9T/BQAEAAAAAADd/9P/BQAEAAAAAADd/9L/BQAEAAAAAADd/9H/BQAEAAAAAADd/9D/BQAEAAAAAADd/8//BQAEAAAAAADd/87/BQAEAAAAAADe/87/BQAEAAAAAADe/8//BQAEAAAAAADe/9D/BQAEAAAAAADe/9H/BQAEAAAAAADe/9L/BQAEAAAAAADe/9P/BQAEAAAAAADe/9T/BQAEAAAAAADe/9X/BQAEAAAAAADe/9b/BQAEAAAAAADe/9f/BQAEAAAAAADe/9j/BQAEAAAAAADe/9n/BQAEAAAAAADe/9r/BQAEAAAAAADe/9v/BQAEAAAAAADe/9z/BQAEAAAAAADe/93/BQAEAAAAAADe/97/BQAEAAAAAADe/9//BQAEAAAAAADe/+D/BQAEAAAAAADf/+D/BQAEAAAAAADf/9//BQAEAAAAAADf/97/BQAEAAAAAADf/93/BQAEAAAAAADf/9z/BQAEAAAAAADf/9v/BQAEAAAAAADf/9r/BQAEAAAAAADf/9n/BQAEAAAAAADf/9j/BQAEAAAAAADf/9f/BQAEAAAAAADf/9b/BQAEAAAAAADf/9X/BQAEAAAAAADf/9T/BQAEAAAAAADf/9P/BQAEAAAAAADf/9L/BQAEAAAAAADf/9H/BQAEAAAAAADf/9D/BQAEAAAAAADf/8//BQAEAAAAAADg/93/BQAEAAAAAADg/97/BQAEAAAAAADg/9//BQAEAAAAAADg/+D/BQAEAAAAAADh/+D/BQAEAAAAAADh/9//BQAEAAAAAADh/97/BQAEAAAAAADh/93/BQAEAAAAAADh/9z/BQAEAAAAAADh/9v/BQAEAAAAAADh/9r/BQAEAAAAAADh/9n/BQAEAAAAAADh/9j/BQAEAAAAAADh/9f/BQAEAAAAAADh/9b/BQAEAAAAAADh/9X/BQAEAAAAAADh/9T/BQAEAAAAAADh/9P/BQAEAAAAAADh/9L/BQAEAAAAAADh/9H/BQAEAAAAAADh/9D/BQAEAAAAAADh/8//BQAEAAAAAADi/9D/BQAEAAAAAADi/9H/BQAEAAAAAADi/9L/BQAEAAAAAADi/9P/BQAEAAAAAADi/9T/BQAEAAAAAADi/9X/BQAEAAAAAADi/9b/BQAEAAAAAADi/9f/BQAEAAAAAADi/9j/BQAEAAAAAADi/9n/BQAEAAAAAADi/9r/BQAEAAAAAADi/9v/BQAEAAAAAADi/9z/BQAEAAAAAADi/93/BQAEAAAAAADi/97/BQAEAAAAAADi/9//BQAEAAAAAADi/+D/BQAEAAAAAADj/+D/BQAEAAAAAADj/9//BQAEAAAAAADj/97/BQAEAAAAAADj/93/BQAEAAAAAADj/9z/BQAEAAAAAADj/9v/BQAEAAAAAADj/9r/BQAEAAAAAADj/9n/BQAEAAAAAADj/9j/BQAEAAAAAADj/9f/BQAEAAAAAADj/9b/BQAEAAAAAADj/9X/BQAEAAAAAADj/9T/BQAEAAAAAADj/9P/BQAEAAAAAADj/9L/BQAEAAAAAADj/9H/BQAEAAAAAADk/9L/BQAEAAAAAADk/9P/BQAEAAAAAADk/9T/BQAEAAAAAADk/9X/BQAEAAAAAADk/9b/BQAEAAAAAADk/9f/BQAEAAAAAADk/9j/BQAEAAAAAADk/9n/BQAEAAAAAADk/9r/BQAEAAAAAADk/9v/BQAEAAAAAADk/9z/BQAEAAAAAADk/93/BQAEAAAAAADk/97/BQAEAAAAAADk/9//BQAEAAAAAADk/+D/BQAEAAAAAADl/+D/BQAEAAAAAADl/9//BQAEAAAAAADl/97/BQAEAAAAAADl/93/BQAEAAAAAADl/9z/BQAEAAAAAADl/9v/BQAEAAAAAADl/9r/BQAEAAAAAADl/9n/BQAEAAAAAADl/9j/BQAEAAAAAADl/9f/BQAEAAAAAADl/9b/BQAEAAAAAADl/9X/BQAEAAAAAADl/9T/BQAEAAAAAADl/9P/BQAEAAAAAADm/9T/BQAEAAAAAADm/9X/BQAEAAAAAADm/9b/BQAEAAAAAADm/9f/BQAEAAAAAADm/9j/BQAEAAAAAADm/9n/BQAEAAAAAADm/9r/BQAEAAAAAADm/9v/BQAEAAAAAADm/9z/BQAEAAAAAADm/93/BQAEAAAAAADm/97/BQAEAAAAAADm/9//BQAEAAAAAADm/+D/BQAEAAAAAADn/+D/BQAEAAAAAADn/9//BQAEAAAAAADn/97/BQAEAAAAAADn/93/BQAEAAAAAADn/9z/BQAEAAAAAADn/9v/BQAEAAAAAADn/9r/BQAEAAAAAADn/9n/BQAEAAAAAADn/9j/BQAEAAAAAADn/9f/BQAEAAAAAADn/9b/BQAEAAAAAADn/9X/BQAEAAAAAADn/9T/BQAEAAAAAADo/9T/BQAEAAAAAADo/9X/BQAEAAAAAADo/9b/BQAEAAAAAADo/9f/BQAEAAAAAADo/9j/BQAEAAAAAADo/9n/BQAEAAAAAADo/9r/BQAEAAAAAADo/9v/BQAEAAAAAADo/9z/BQAEAAAAAADo/93/BQAEAAAAAADo/97/BQAEAAAAAADo/9//BQAEAAAAAADo/+D/BQAEAAAAAADp/+D/BQAEAAAAAADp/9//BQAEAAAAAADp/97/BQAEAAAAAADp/93/BQAEAAAAAADp/9z/BQAEAAAAAADp/9v/BQAEAAAAAADp/9r/BQAEAAAAAADp/9n/BQAEAAAAAADp/9j/BQAEAAAAAADp/9f/BQAEAAAAAADp/9b/BQAEAAAAAADp/9X/BQAEAAAAAADp/9T/BQAEAAAAAADq/9T/BQAEAAAAAADq/9X/BQAEAAAAAADq/9b/BQAEAAAAAADq/9f/BQAEAAAAAADq/9j/BQAEAAAAAADq/9n/BQAEAAAAAADq/9r/BQAEAAAAAADq/9v/BQAEAAAAAADq/9z/BQAEAAAAAADq/93/BQAEAAAAAADq/97/BQAEAAAAAADq/9//BQAEAAAAAADq/+D/BQAEAAAAAADr/+D/BQAEAAAAAADr/9//BQAEAAAAAADr/97/BQAEAAAAAADr/93/BQAEAAAAAADr/9z/BQAEAAAAAADr/9v/BQAEAAAAAADr/9r/BQAEAAAAAADr/9n/BQAEAAAAAADr/9j/BQAEAAAAAADr/9f/BQAEAAAAAADr/9b/BQAEAAAAAADr/9X/BQAEAAAAAADr/9T/BQAEAAAAAADs/9T/BQAEAAAAAADs/9X/BQAEAAAAAADs/9b/BQAEAAAAAADs/9f/BQAEAAAAAADs/9j/BQAEAAAAAADs/9n/BQAEAAAAAADs/9r/BQAEAAAAAADs/9v/BQAEAAAAAADs/9z/BQAEAAAAAADs/93/BQAEAAAAAADs/97/BQAEAAAAAADs/9//BQAEAAAAAADs/+D/BQAEAAAAAADt/+D/BQAEAAAAAADt/9//BQAEAAAAAADt/97/BQAEAAAAAADt/93/BQAEAAAAAADt/9z/BQAEAAAAAADt/9v/BQAEAAAAAADt/9r/BQAEAAAAAADt/9n/BQAEAAAAAADt/9j/BQAEAAAAAADt/9f/BQAEAAAAAADt/9b/BQAEAAAAAADt/9X/BQAEAAAAAADt/9T/BQAEAAAAAADu/9T/BQAEAAAAAADu/9X/BQAEAAAAAADu/9b/BQAEAAAAAADu/9f/BQAEAAAAAADu/9j/BQAEAAAAAADu/9n/BQAEAAAAAADu/9r/BQAEAAAAAADu/9v/BQAEAAAAAADu/9z/BQAEAAAAAADu/93/BQAEAAAAAADu/97/BQAEAAAAAADu/9//BQAEAAAAAADu/+D/BQAEAAAAAADv/+D/BQAEAAAAAADv/9//BQAEAAAAAADv/97/BQAEAAAAAADv/93/BQAEAAAAAADv/9z/BQAEAAAAAADv/9v/BQAEAAAAAADv/9r/BQAEAAAAAADv/9n/BQAEAAAAAADv/9j/BQAEAAAAAADv/9f/BQAEAAAAAADv/9b/BQAEAAAAAADv/9X/BQAEAAAAAADv/9T/BQAEAAAAAADw/9X/BQAEAAAAAADw/9b/BQAEAAAAAADw/9f/BQAEAAAAAADw/9j/BQAEAAAAAADw/9n/BQAEAAAAAADw/9r/BQAEAAAAAADw/9v/BQAEAAAAAADw/9z/BQAEAAAAAADw/93/BQAEAAAAAADw/97/BQAEAAAAAADw/9//BQAEAAAAAADw/+D/BQAEAAAAAADx/+D/BQAEAAAAAADx/9//BQAEAAAAAADx/97/BQAEAAAAAADx/93/BQAEAAAAAADx/9z/BQAEAAAAAADx/9v/BQAEAAAAAADx/9r/BQAEAAAAAADx/9n/BQAEAAAAAADx/9j/BQAEAAAAAADx/9f/BQAEAAAAAADx/9b/BQAEAAAAAADy/9f/BQAEAAAAAADy/9j/BQAEAAAAAADy/9n/BQAEAAAAAADy/9r/BQAEAAAAAADy/9v/BQAEAAAAAADy/9z/BQAEAAAAAADy/93/BQAEAAAAAADy/97/BQAEAAAAAADy/9//BQAEAAAAAADy/+D/BQAEAAAAAADz/+D/BQAEAAAAAADz/9//BQAEAAAAAADz/97/BQAEAAAAAADz/93/BQAEAAAAAADz/9z/BQAEAAAAAADz/9v/BQAEAAAAAADz/9r/BQAEAAAAAADz/9n/BQAEAAAAAADz/9j/BQAEAAAAAAD0/9n/BQAEAAAAAAD0/9r/BQAEAAAAAAD0/9v/BQAEAAAAAAD0/9z/BQAEAAAAAAD0/93/BQAEAAAAAAD0/97/BQAEAAAAAAD0/9//BQAEAAAAAAD0/+D/BQAEAAAAAAD1/+D/BQAEAAAAAAD1/9//BQAEAAAAAAD1/97/BQAEAAAAAAD1/93/BQAEAAAAAAD1/9z/BQAEAAAAAAD1/9v/BQAEAAAAAAD1/9r/BQAEAAAAAAD2/9v/BQAEAAAAAAD2/9z/BQAEAAAAAAD2/93/BQAEAAAAAAD2/97/BQAEAAAAAAD2/9//BQAEAAAAAAD2/+D/BQAEAAAAAAD3/+D/BQAEAAAAAAD3/9//BQAEAAAAAAD3/97/BQAEAAAAAAD3/93/BQAEAAAAAAD3/9z/BQAEAAAAAAD4/93/BQAEAAAAAAD4/97/BQAEAAAAAAD4/9//BQAEAAAAAAD4/+D/BQAEAAAAAAD5/+D/BQAEAAAAAAD5/9//BQAEAAAAAAD5/97/BQAEAAAAAAD6/9//BQAEAAAAAAD6/+D/BQAEAAAAAAD7/+D/BQAEAAAAAAD7/9//BQAEAAAAAAD8/+D/BQAEAAAAAAD9/+D/BQAEAAAAAAD+/+D/BQAEAAAAAAD//+D/BQAEAAAAAAAAAOD/BQAEAAAAAAABAOD/BQAEAAAAAAACAOD/BQAEAAAAAAADAOD/BQAEAAAAAAAEAOD/BQAEAAAAAAAFAOD/BQAEAAAAAAAGAOD/BQAEAAAAAAAHAOD/BQAEAAAAAAAIAOD/BQAEAAAAAAAJAOD/BQAEAAAAAAAKAOD/BQAEAAAAAAALAOD/BQAEAAAAAAA=")
 tile_set = SubResource("TileSet_nwg7s")
 
-[node name="FondChaud8" type="Sprite2D" parent="Page8/TML_chaud" unique_id=1499274655]
+[node name="FondChaud7" type="Sprite2D" parent="Page7bis/TML_chaud" unique_id=1574329830]
 z_index = -2
 position = Vector2(860, -2821)
 scale = Vector2(8.657442, 3.6860814)
 texture = ExtResource("4_0c7d2")
 
-[node name="PageTurnSFX" type="AudioStreamPlayer2D" parent="Page8" unique_id=325990535]
+[node name="PageTurnSFX" type="AudioStreamPlayer2D" parent="Page7bis" unique_id=716500387]
 stream = ExtResource("3_1gikw")
 max_distance = 2e+18
 attenuation = 1e-14
 bus = &"SFX"
 
-[node name="PageTurnSFX2" type="AudioStreamPlayer2D" parent="Page8" unique_id=1841323646]
+[node name="PageTurnSFX2" type="AudioStreamPlayer2D" parent="Page7bis" unique_id=1228649369]
 stream = ExtResource("4_gux8m")
 max_distance = 2e+18
 attenuation = 1e-14
 bus = &"SFX"
 
-[node name="PageTurnSFX3" type="AudioStreamPlayer2D" parent="Page8" unique_id=1205058837]
+[node name="PageTurnSFX3" type="AudioStreamPlayer2D" parent="Page7bis" unique_id=1927722546]
 stream = ExtResource("6_nwg7s")
 max_distance = 2e+18
 attenuation = 1e-14
 bus = &"SFX"
 
-[node name="PageTurnSFX4" type="AudioStreamPlayer2D" parent="Page8" unique_id=1208197925]
+[node name="PageTurnSFX4" type="AudioStreamPlayer2D" parent="Page7bis" unique_id=1397406409]
 stream = ExtResource("7_3lyba")
 max_distance = 2e+18
 attenuation = 1e-14
 bus = &"SFX"
 
-[node name="PageTurnSFX5" type="AudioStreamPlayer2D" parent="Page8" unique_id=412319976]
+[node name="PageTurnSFX5" type="AudioStreamPlayer2D" parent="Page7bis" unique_id=1377847027]
 stream = ExtResource("8_bd8q8")
 max_distance = 2e+18
 attenuation = 1e-14
 bus = &"SFX"
 
-[node name="PageTurnSFX6" type="AudioStreamPlayer2D" parent="Page8" unique_id=91177081]
+[node name="PageTurnSFX6" type="AudioStreamPlayer2D" parent="Page7bis" unique_id=1539840366]
 stream = ExtResource("9_jryrq")
 max_distance = 2e+18
 attenuation = 1e-14
 bus = &"SFX"
 
-[node name="ToRight" type="Area2D" parent="Page8" unique_id=5920927]
+[node name="ToRight" type="Area2D" parent="Page7bis" unique_id=990036857]
 script = ExtResource("7_ih0dn")
 
-[node name="ChangeCamArea" type="CollisionShape2D" parent="Page8/ToRight" unique_id=2066419051]
+[node name="ChangeCamArea" type="CollisionShape2D" parent="Page7bis/ToRight" unique_id=391620712]
 position = Vector2(792.5, -2810)
 shape = SubResource("RectangleShape2D_3lyba")
-script = ExtResource("27_o4buj")
+script = ExtResource("8_i6fb1")
 
-[node name="InvisibleBarrier" type="AnimatableBody2D" parent="Page8" unique_id=185232210]
+[node name="InvisibleBarrier" type="AnimatableBody2D" parent="Page7bis" unique_id=260124730]
 
-[node name="Barrier" type="CollisionShape2D" parent="Page8/InvisibleBarrier" unique_id=1280288020]
+[node name="Barrier" type="CollisionShape2D" parent="Page7bis/InvisibleBarrier" unique_id=22134264]
 position = Vector2(753.5, -2772)
 shape = SubResource("RectangleShape2D_spqry")
-script = ExtResource("28_q5epn")
+script = ExtResource("9_nwg7s")
 
-[node name="Reboot" type="Area2D" parent="Page8" unique_id=1707800052]
+[node name="Reboot" type="Area2D" parent="Page7bis" unique_id=96908658]
 script = ExtResource("10_i6fb1")
 
-[node name="RebootArea" type="CollisionShape2D" parent="Page8/Reboot" unique_id=445278190]
+[node name="RebootArea" type="CollisionShape2D" parent="Page7bis/Reboot" unique_id=430850485]
 position = Vector2(725.75, -2809)
 shape = SubResource("RectangleShape2D_4newj")
 
-[node name="Page8bis" parent="." unique_id=1905723317 instance=ExtResource("2_l22gy")]
-position = Vector2(57847, -2120)
+[node name="ToRight2" type="Area2D" parent="Page7bis" unique_id=1034229094]
+script = ExtResource("7_ih0dn")
 
-[node name="PageTurnAnim" type="AnimatedSprite2D" parent="Page8bis" unique_id=587152695]
-z_index = 3
+[node name="ChangeCamArea" type="CollisionShape2D" parent="Page7bis/ToRight2" unique_id=1560188778]
+position = Vector2(4184.5, -2810)
+shape = SubResource("RectangleShape2D_3lyba")
+script = ExtResource("8_i6fb1")
+
+[node name="InvisibleBarrier2" type="AnimatableBody2D" parent="Page7bis" unique_id=1881601481]
+
+[node name="Barrier" type="CollisionShape2D" parent="Page7bis/InvisibleBarrier2" unique_id=1351229065]
+position = Vector2(4145.5, -2772)
+shape = SubResource("RectangleShape2D_spqry")
+script = ExtResource("9_nwg7s")
+
+[node name="Reboot2" type="Area2D" parent="Page7bis" unique_id=2039162352]
+script = ExtResource("10_i6fb1")
+
+[node name="RebootArea" type="CollisionShape2D" parent="Page7bis/Reboot2" unique_id=527739216]
+position = Vector2(4117.75, -2809)
+shape = SubResource("RectangleShape2D_4newj")
+
+[node name="Page8" parent="." unique_id=1772969845 instance=ExtResource("2_l22gy")]
+position = Vector2(57826, -2136)
+
+[node name="PageTurnAnim" type="AnimatedSprite2D" parent="Page8" unique_id=1148783512]
+z_index = -1
 position = Vector2(-2598, -2813)
 scale = Vector2(8.582316, 3.6867337)
 sprite_frames = SubResource("SpriteFrames_d7522")
 animation = &"PageTurn"
 script = ExtResource("3_2ru4x")
 
-[node name="AnimationPlayer" type="AnimationPlayer" parent="Page8bis/PageTurnAnim" unique_id=1048610216]
+[node name="AnimationPlayer" type="AnimationPlayer" parent="Page8/PageTurnAnim" unique_id=1433853814]
 libraries/ = SubResource("AnimationLibrary_2ru4x")
 
-[node name="PageTurnAnim2" type="AnimatedSprite2D" parent="Page8bis" unique_id=743487269]
+[node name="PageTurnAnim2" type="AnimatedSprite2D" parent="Page8" unique_id=1626814069]
 z_index = -1
 position = Vector2(-6067, -2813)
 scale = Vector2(8.58, 3.68)
@@ -3139,91 +3158,113 @@ animation = &"PageTurn2"
 frame = 11
 frame_progress = 1.0
 
-[node name="AnimationPlayer2" type="AnimationPlayer" parent="Page8bis/PageTurnAnim2" unique_id=1936762814]
+[node name="AnimationPlayer2" type="AnimationPlayer" parent="Page8/PageTurnAnim2" unique_id=337007371]
 libraries/ = SubResource("AnimationLibrary_lifao")
 
-[node name="TML_froid" type="TileMapLayer" parent="Page8bis" unique_id=2018563042]
+[node name="TML_froid" type="TileMapLayer" parent="Page8" unique_id=2097474094]
 z_index = 1
 tile_set = SubResource("TileSet_um2sp")
 
-[node name="FondFroid8" type="Sprite2D" parent="Page8bis/TML_froid" unique_id=943256305]
+[node name="FondFroid7" type="Sprite2D" parent="Page8/TML_froid" unique_id=1962957810]
 z_index = -2
 position = Vector2(-2616, -2819)
 scale = Vector2(8.704296, 3.6850557)
 texture = ExtResource("3_i0y3o")
 
-[node name="TML_chaud" type="TileMapLayer" parent="Page8bis" unique_id=1800093253]
+[node name="TML_chaud" type="TileMapLayer" parent="Page8" unique_id=755040359]
 z_index = 1
 tile_set = SubResource("TileSet_nwg7s")
 
-[node name="FondChaud8" type="Sprite2D" parent="Page8bis/TML_chaud" unique_id=862694046]
+[node name="FondChaud7" type="Sprite2D" parent="Page8/TML_chaud" unique_id=1098764586]
 z_index = -2
 position = Vector2(860, -2821)
 scale = Vector2(8.657442, 3.6860814)
 texture = ExtResource("4_0c7d2")
 
-[node name="PageTurnSFX" type="AudioStreamPlayer2D" parent="Page8bis" unique_id=1352829732]
+[node name="PageTurnSFX" type="AudioStreamPlayer2D" parent="Page8" unique_id=1781753974]
 stream = ExtResource("3_1gikw")
 max_distance = 2e+18
 attenuation = 1e-14
 bus = &"SFX"
 
-[node name="PageTurnSFX2" type="AudioStreamPlayer2D" parent="Page8bis" unique_id=1451020180]
+[node name="PageTurnSFX2" type="AudioStreamPlayer2D" parent="Page8" unique_id=1843039573]
 stream = ExtResource("4_gux8m")
 max_distance = 2e+18
 attenuation = 1e-14
 bus = &"SFX"
 
-[node name="PageTurnSFX3" type="AudioStreamPlayer2D" parent="Page8bis" unique_id=1904833959]
+[node name="PageTurnSFX3" type="AudioStreamPlayer2D" parent="Page8" unique_id=683421966]
 stream = ExtResource("6_nwg7s")
 max_distance = 2e+18
 attenuation = 1e-14
 bus = &"SFX"
 
-[node name="PageTurnSFX4" type="AudioStreamPlayer2D" parent="Page8bis" unique_id=1098890246]
+[node name="PageTurnSFX4" type="AudioStreamPlayer2D" parent="Page8" unique_id=1597413288]
 stream = ExtResource("7_3lyba")
 max_distance = 2e+18
 attenuation = 1e-14
 bus = &"SFX"
 
-[node name="PageTurnSFX5" type="AudioStreamPlayer2D" parent="Page8bis" unique_id=2102560854]
+[node name="PageTurnSFX5" type="AudioStreamPlayer2D" parent="Page8" unique_id=273325405]
 stream = ExtResource("8_bd8q8")
 max_distance = 2e+18
 attenuation = 1e-14
 bus = &"SFX"
 
-[node name="PageTurnSFX6" type="AudioStreamPlayer2D" parent="Page8bis" unique_id=969465608]
+[node name="PageTurnSFX6" type="AudioStreamPlayer2D" parent="Page8" unique_id=443759077]
 stream = ExtResource("9_jryrq")
 max_distance = 2e+18
 attenuation = 1e-14
 bus = &"SFX"
 
-[node name="ToRight" type="Area2D" parent="Page8bis" unique_id=1091728320]
+[node name="ToRight" type="Area2D" parent="Page8" unique_id=1387690428]
 script = ExtResource("7_ih0dn")
 
-[node name="ChangeCamArea" type="CollisionShape2D" parent="Page8bis/ToRight" unique_id=1761345651]
+[node name="ChangeCamArea" type="CollisionShape2D" parent="Page8/ToRight" unique_id=802954261]
 position = Vector2(792.5, -2810)
 shape = SubResource("RectangleShape2D_3lyba")
-script = ExtResource("27_o4buj")
+script = ExtResource("8_i6fb1")
 
-[node name="InvisibleBarrier" type="AnimatableBody2D" parent="Page8bis" unique_id=639104505]
+[node name="InvisibleBarrier" type="AnimatableBody2D" parent="Page8" unique_id=69463840]
 
-[node name="Barrier" type="CollisionShape2D" parent="Page8bis/InvisibleBarrier" unique_id=1432091266]
+[node name="Barrier" type="CollisionShape2D" parent="Page8/InvisibleBarrier" unique_id=2042125145]
 position = Vector2(753.5, -2772)
 shape = SubResource("RectangleShape2D_spqry")
-script = ExtResource("28_q5epn")
+script = ExtResource("9_nwg7s")
 
-[node name="Reboot" type="Area2D" parent="Page8bis" unique_id=572459503]
+[node name="Reboot" type="Area2D" parent="Page8" unique_id=1744522762]
 script = ExtResource("10_i6fb1")
 
-[node name="RebootArea" type="CollisionShape2D" parent="Page8bis/Reboot" unique_id=1028101236]
+[node name="RebootArea" type="CollisionShape2D" parent="Page8/Reboot" unique_id=1413222403]
 position = Vector2(725.75, -2809)
 shape = SubResource("RectangleShape2D_4newj")
 
-[node name="Page8bis2" parent="." unique_id=835955485 instance=ExtResource("2_l22gy")]
-position = Vector2(64802, -2130)
+[node name="ToRight2" type="Area2D" parent="Page8" unique_id=1937044673]
+script = ExtResource("7_ih0dn")
 
-[node name="PageTurnAnim" type="AnimatedSprite2D" parent="Page8bis2" unique_id=1284552142]
+[node name="ChangeCamArea" type="CollisionShape2D" parent="Page8/ToRight2" unique_id=322177949]
+position = Vector2(4184.5, -2810)
+shape = SubResource("RectangleShape2D_3lyba")
+script = ExtResource("8_i6fb1")
+
+[node name="InvisibleBarrier2" type="AnimatableBody2D" parent="Page8" unique_id=2081707371]
+
+[node name="Barrier" type="CollisionShape2D" parent="Page8/InvisibleBarrier2" unique_id=1142678791]
+position = Vector2(4145.5, -2772)
+shape = SubResource("RectangleShape2D_spqry")
+script = ExtResource("9_nwg7s")
+
+[node name="Reboot2" type="Area2D" parent="Page8" unique_id=1853209193]
+script = ExtResource("10_i6fb1")
+
+[node name="RebootArea" type="CollisionShape2D" parent="Page8/Reboot2" unique_id=1687746460]
+position = Vector2(4117.75, -2809)
+shape = SubResource("RectangleShape2D_4newj")
+
+[node name="PageFin" parent="." unique_id=1278131795 instance=ExtResource("2_l22gy")]
+position = Vector2(64823, -77)
+
+[node name="PageTurnAnim" type="AnimatedSprite2D" parent="PageFin" unique_id=1108418733]
 z_index = -1
 position = Vector2(-2598, -2813)
 scale = Vector2(8.582316, 3.6867337)
@@ -3231,11 +3272,11 @@ sprite_frames = SubResource("SpriteFrames_d7522")
 animation = &"PageTurn"
 script = ExtResource("3_2ru4x")
 
-[node name="AnimationPlayer" type="AnimationPlayer" parent="Page8bis2/PageTurnAnim" unique_id=799935786]
+[node name="AnimationPlayer" type="AnimationPlayer" parent="PageFin/PageTurnAnim" unique_id=1062602574]
 libraries/ = SubResource("AnimationLibrary_2ru4x")
 
-[node name="PageTurnAnim2" type="AnimatedSprite2D" parent="Page8bis2" unique_id=439302784]
-z_index = 3
+[node name="PageTurnAnim2" type="AnimatedSprite2D" parent="PageFin" unique_id=136937]
+z_index = -1
 position = Vector2(-6067, -2813)
 scale = Vector2(8.58, 3.68)
 sprite_frames = SubResource("SpriteFrames_evhq4")
@@ -3243,94 +3284,115 @@ animation = &"PageTurn2"
 frame = 11
 frame_progress = 1.0
 
-[node name="AnimationPlayer2" type="AnimationPlayer" parent="Page8bis2/PageTurnAnim2" unique_id=1547874944]
+[node name="AnimationPlayer2" type="AnimationPlayer" parent="PageFin/PageTurnAnim2" unique_id=1447806541]
 libraries/ = SubResource("AnimationLibrary_lifao")
 
-[node name="TML_froid" type="TileMapLayer" parent="Page8bis2" unique_id=1913274882]
+[node name="TML_froid" type="TileMapLayer" parent="PageFin" unique_id=1107055417]
 z_index = 1
 tile_set = SubResource("TileSet_um2sp")
 
-[node name="FondFroid8" type="Sprite2D" parent="Page8bis2/TML_froid" unique_id=937078876]
+[node name="FondFroid7" type="Sprite2D" parent="PageFin/TML_froid" unique_id=785271748]
 z_index = -2
 position = Vector2(-2616, -2819)
 scale = Vector2(8.704296, 3.6850557)
 texture = ExtResource("3_i0y3o")
 
-[node name="TML_chaud" type="TileMapLayer" parent="Page8bis2" unique_id=2133982649]
+[node name="TML_chaud" type="TileMapLayer" parent="PageFin" unique_id=1024505614]
 z_index = 1
 tile_set = SubResource("TileSet_nwg7s")
 
-[node name="FondChaud8" type="Sprite2D" parent="Page8bis2/TML_chaud" unique_id=1640582757]
+[node name="FondChaud7" type="Sprite2D" parent="PageFin/TML_chaud" unique_id=626186586]
 z_index = -2
 position = Vector2(860, -2821)
 scale = Vector2(8.657442, 3.6860814)
 texture = ExtResource("4_0c7d2")
 
-[node name="PageTurnSFX" type="AudioStreamPlayer2D" parent="Page8bis2" unique_id=402318444]
+[node name="PageTurnSFX" type="AudioStreamPlayer2D" parent="PageFin" unique_id=895596304]
 stream = ExtResource("3_1gikw")
 max_distance = 2e+18
 attenuation = 1e-14
 bus = &"SFX"
 
-[node name="PageTurnSFX2" type="AudioStreamPlayer2D" parent="Page8bis2" unique_id=959294834]
+[node name="PageTurnSFX2" type="AudioStreamPlayer2D" parent="PageFin" unique_id=2066112177]
 stream = ExtResource("4_gux8m")
 max_distance = 2e+18
 attenuation = 1e-14
 bus = &"SFX"
 
-[node name="PageTurnSFX3" type="AudioStreamPlayer2D" parent="Page8bis2" unique_id=1525723453]
+[node name="PageTurnSFX3" type="AudioStreamPlayer2D" parent="PageFin" unique_id=1264505833]
 stream = ExtResource("6_nwg7s")
 max_distance = 2e+18
 attenuation = 1e-14
 bus = &"SFX"
 
-[node name="PageTurnSFX4" type="AudioStreamPlayer2D" parent="Page8bis2" unique_id=434027513]
+[node name="PageTurnSFX4" type="AudioStreamPlayer2D" parent="PageFin" unique_id=1345083551]
 stream = ExtResource("7_3lyba")
 max_distance = 2e+18
 attenuation = 1e-14
 bus = &"SFX"
 
-[node name="PageTurnSFX5" type="AudioStreamPlayer2D" parent="Page8bis2" unique_id=912206283]
+[node name="PageTurnSFX5" type="AudioStreamPlayer2D" parent="PageFin" unique_id=1678070302]
 stream = ExtResource("8_bd8q8")
 max_distance = 2e+18
 attenuation = 1e-14
 bus = &"SFX"
 
-[node name="PageTurnSFX6" type="AudioStreamPlayer2D" parent="Page8bis2" unique_id=394859869]
+[node name="PageTurnSFX6" type="AudioStreamPlayer2D" parent="PageFin" unique_id=1107561712]
 stream = ExtResource("9_jryrq")
 max_distance = 2e+18
 attenuation = 1e-14
 bus = &"SFX"
 
-[node name="ToRight" type="Area2D" parent="Page8bis2" unique_id=663249680]
+[node name="ToRight" type="Area2D" parent="PageFin" unique_id=641402053]
 script = ExtResource("7_ih0dn")
 
-[node name="ChangeCamArea" type="CollisionShape2D" parent="Page8bis2/ToRight" unique_id=43258139]
+[node name="ChangeCamArea" type="CollisionShape2D" parent="PageFin/ToRight" unique_id=1484389392]
 position = Vector2(792.5, -2810)
 shape = SubResource("RectangleShape2D_3lyba")
-script = ExtResource("27_o4buj")
+script = ExtResource("8_i6fb1")
 
-[node name="InvisibleBarrier" type="AnimatableBody2D" parent="Page8bis2" unique_id=166160347]
+[node name="InvisibleBarrier" type="AnimatableBody2D" parent="PageFin" unique_id=645340082]
 
-[node name="Barrier" type="CollisionShape2D" parent="Page8bis2/InvisibleBarrier" unique_id=1156443447]
+[node name="Barrier" type="CollisionShape2D" parent="PageFin/InvisibleBarrier" unique_id=1313155680]
 position = Vector2(753.5, -2772)
 shape = SubResource("RectangleShape2D_spqry")
-script = ExtResource("28_q5epn")
+script = ExtResource("9_nwg7s")
 
-[node name="Reboot" type="Area2D" parent="Page8bis2" unique_id=1349891124]
+[node name="Reboot" type="Area2D" parent="PageFin" unique_id=1548267447]
 script = ExtResource("10_i6fb1")
 
-[node name="RebootArea" type="CollisionShape2D" parent="Page8bis2/Reboot" unique_id=1217525737]
+[node name="RebootArea" type="CollisionShape2D" parent="PageFin/Reboot" unique_id=1702505778]
 position = Vector2(725.75, -2809)
+shape = SubResource("RectangleShape2D_4newj")
+
+[node name="ToRight2" type="Area2D" parent="PageFin" unique_id=1083568434]
+script = ExtResource("7_ih0dn")
+
+[node name="ChangeCamArea" type="CollisionShape2D" parent="PageFin/ToRight2" unique_id=870067003]
+position = Vector2(4184.5, -2810)
+shape = SubResource("RectangleShape2D_3lyba")
+script = ExtResource("8_i6fb1")
+
+[node name="InvisibleBarrier2" type="AnimatableBody2D" parent="PageFin" unique_id=2057792542]
+
+[node name="Barrier" type="CollisionShape2D" parent="PageFin/InvisibleBarrier2" unique_id=896152993]
+position = Vector2(4145.5, -2772)
+shape = SubResource("RectangleShape2D_spqry")
+script = ExtResource("9_nwg7s")
+
+[node name="Reboot2" type="Area2D" parent="PageFin" unique_id=1015452088]
+script = ExtResource("10_i6fb1")
+
+[node name="RebootArea" type="CollisionShape2D" parent="PageFin/Reboot2" unique_id=425398041]
+position = Vector2(4117.75, -2809)
 shape = SubResource("RectangleShape2D_4newj")
 
 [node name="Page9" parent="." unique_id=476906412 instance=ExtResource("2_l22gy")]
-position = Vector2(70588, -6889.998)
-rotation = -0.92491484
+position = Vector2(64868, 2415)
 script = ExtResource("27_4fpbf")
 
 [node name="PageTurnAnim2" type="AnimatedSprite2D" parent="Page9" unique_id=1165774329]
-z_index = 3
+z_index = -1
 position = Vector2(-6067, -2813)
 scale = Vector2(8.58, 3.68)
 sprite_frames = SubResource("SpriteFrames_evhq4")
@@ -3485,10 +3547,10 @@ position = Vector2(47357, -5405)
 [connection signal="animation_finished" from="Page6/PageTurnAnim2" to="Page6/PageTurnAnim" method="_on_page_turn_anim_2_animation_finished"]
 [connection signal="animation_finished" from="Page7/PageTurnAnim" to="Page7/PageTurnAnim" method="_on_animation_finished"]
 [connection signal="animation_finished" from="Page7/PageTurnAnim2" to="Page7/PageTurnAnim" method="_on_page_turn_anim_2_animation_finished"]
+[connection signal="animation_finished" from="Page7bis/PageTurnAnim" to="Page7bis/PageTurnAnim" method="_on_animation_finished"]
+[connection signal="animation_finished" from="Page7bis/PageTurnAnim2" to="Page7bis/PageTurnAnim" method="_on_page_turn_anim_2_animation_finished"]
 [connection signal="animation_finished" from="Page8/PageTurnAnim" to="Page8/PageTurnAnim" method="_on_animation_finished"]
 [connection signal="animation_finished" from="Page8/PageTurnAnim2" to="Page8/PageTurnAnim" method="_on_page_turn_anim_2_animation_finished"]
-[connection signal="animation_finished" from="Page8bis/PageTurnAnim" to="Page8bis/PageTurnAnim" method="_on_animation_finished"]
-[connection signal="animation_finished" from="Page8bis/PageTurnAnim2" to="Page8bis/PageTurnAnim" method="_on_page_turn_anim_2_animation_finished"]
-[connection signal="animation_finished" from="Page8bis2/PageTurnAnim" to="Page8bis2/PageTurnAnim" method="_on_animation_finished"]
-[connection signal="animation_finished" from="Page8bis2/PageTurnAnim2" to="Page8bis2/PageTurnAnim" method="_on_page_turn_anim_2_animation_finished"]
+[connection signal="animation_finished" from="PageFin/PageTurnAnim" to="PageFin/PageTurnAnim" method="_on_animation_finished"]
+[connection signal="animation_finished" from="PageFin/PageTurnAnim2" to="PageFin/PageTurnAnim" method="_on_page_turn_anim_2_animation_finished"]
 [connection signal="finished" from="Page9/End" to="Page9" method="_on_end_finished"]
