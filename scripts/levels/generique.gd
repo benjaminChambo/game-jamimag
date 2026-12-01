@@ -26,12 +26,27 @@ func _ready():
 	message.text = "Vous avez tourné la page."
 	credits.text = ""
 	$ZoneFin.corps_detecte.connect(_show)
+	get_node("../Page1/ToRight").corps_detecte.connect(_stop)
+	get_node("../Page1/ToRight2").corps_detecte.connect(_stop)
+	get_node("../Page2/ToRight").corps_detecte.connect(_stop)
+	get_node("../Page2/ToRight2").corps_detecte.connect(_stop)
+	get_node("../Page3/ToRight").corps_detecte.connect(_stop)
+	get_node("../Page3/ToRight2").corps_detecte.connect(_stop)
+	get_node("../Page4/ToRight").corps_detecte.connect(_stop)
+	get_node("../Page4/ToRight2").corps_detecte.connect(_stop)
+	get_node("../Page5/ToRight").corps_detecte.connect(_stop)
+	get_node("../Page5/ToRight2").corps_detecte.connect(_stop)
+	get_node("../Page6/ToRight").corps_detecte.connect(_stop)
+	get_node("../Page6/ToRight2").corps_detecte.connect(_stop)
+	get_node("../Page7/ToRight").corps_detecte.connect(_stop)
+	get_node("../Page7/ToRight2").corps_detecte.connect(_stop)
+	get_node("../Page8/ToRight").corps_detecte.connect(_stop)
+	get_node("../Page8/ToRight2").corps_detecte.connect(_stop)
 	get_node("../Page9/ToRight").corps_detecte.connect(_stop)
 	get_node("../Page9/ToRight2").corps_detecte.connect(_stop)
 
 func _show ():
 	showvar = true
-	page += 1
 
 func _process(_delta):
 	if stop:
@@ -121,7 +136,7 @@ func hide_all():
 	get_node("../Page7/TML_froid/FondFroid7").hide()
 	get_node("../Page8/TML_chaud/FondChaud8").hide()
 	get_node("../Page8/TML_froid/FondFroid8").hide()
-	get_node("../Page9/TML_froid/FondChaud9").hide()
+	get_node("../Page9/TML_chaud/FondChaud9").hide()
 	get_node("../Page9/TML_froid/FondFroid9").hide()
 	get_node("../PageFin/TML_froid/FondFroidFin").hide()
 

@@ -242,7 +242,7 @@ func _on_page_turn_anim_2_animation_finished() -> void:
 	get_node("../../Page7/PageTurnAnim2").hide()
 	get_node("../../Page8/PageTurnAnim2").hide()
 	get_node("../../Page9/PageTurnAnim2").hide()
-	get_node("../../Page10/PageTurnAnim2").hide()
+	get_node("../../PageFin/PageTurnAnim2").hide()
 
 func _move_anim():
 	page += 1

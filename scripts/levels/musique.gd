@@ -1,7 +1,8 @@
 extends Node2D
 
-@export var musique_2: AudioStream
 @export var musique_1: AudioStream
+@export var musique_2: AudioStream
+
 
 @export var niveau_changement_musique = 5
 @export var niveau_arret_musique = 10
