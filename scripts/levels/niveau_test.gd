@@ -24,7 +24,10 @@ func _ready():
 	get_node("../Page7/ToRight").corps_detecte.connect(_stop)
 	get_node("../Page7/ToRight2").corps_detecte.connect(_stop)
 	get_node("../Page8/ToRight").corps_detecte.connect(_stop)
-	get_node("../Page9/ZoneFin").corps_detecte.connect(_show)
+	get_node("../Page8/ToRight2").corps_detecte.connect(_stop)
+	get_node("../Page9/ToRight").corps_detecte.connect(_stop)
+	get_node("../Page9/ToRight2").corps_detecte.connect(_stop)
+	get_node("../PageFin/ZoneFin").corps_detecte.connect(_show)
 
 func _show():
 	stop = true
@@ -88,6 +91,8 @@ func _physics_process(_delta: float) -> void:
 				get_node("../Page7/TML_chaud/FondChaud7").show()
 			elif page == 15 or page == 16:
 				get_node("../Page8/TML_chaud/FondChaud8").show()
+			elif page == 17 or page == 18:
+				get_node("../Page9/TML_chaud/FondChaud9").show()
 		elif currentTile == 2:
 			currentTile = 1
 			map_2.set_enabled(false)
@@ -108,8 +113,10 @@ func _physics_process(_delta: float) -> void:
 				get_node("../Page7/TML_froid/FondFroid7").show()
 			elif page == 14 or page == 15:
 				get_node("../Page8/TML_froid/FondFroid8").show()
-			else:
+			elif page == 16 or page == 17:
 				get_node("../Page9/TML_froid/FondFroid9").show()
+			elif page == 18 or page == 19:
+				get_node("../PageFin/TML_froid/FondFroidFin").show()
 
 
 func hide_all():
@@ -129,8 +136,9 @@ func hide_all():
 	get_node("../Page7/TML_froid/FondFroid7").hide()
 	get_node("../Page8/TML_chaud/FondChaud8").hide()
 	get_node("../Page8/TML_froid/FondFroid8").hide()
+	get_node("../Page9/TML_froid/FondChaud9").hide()
 	get_node("../Page9/TML_froid/FondFroid9").hide()
-
+	get_node("../PageFin/TML_froid/FondFroidFin").hide()
 
 func _on_ouverture_book_animation_finished() -> void:
 	if fond_prem == 0:

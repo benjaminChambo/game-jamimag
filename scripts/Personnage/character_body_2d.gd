@@ -19,6 +19,9 @@ func _ready():
 	get_node("../Page7/ToRight").corps_detecte.connect(_stop)
 	get_node("../Page7/ToRight2").corps_detecte.connect(_stop)
 	get_node("../Page8/ToRight").corps_detecte.connect(_stop)
+	get_node("../Page8/ToRight2").corps_detecte.connect(_stop)
+	get_node("../Page9/ToRight").corps_detecte.connect(_stop)
+	get_node("../Page9/ToRight2").corps_detecte.connect(_stop)
 	
 func _stop():
 	stop = true

@@ -2,6 +2,7 @@ extends AnimatedSprite2D
 
 var page = 1
 var recto = true
+var fin = false
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
@@ -14,6 +15,8 @@ func _ready() -> void:
 	get_node("../../Page6/PageTurnAnim2").hide()
 	get_node("../../Page7/PageTurnAnim2").hide()
 	get_node("../../Page8/PageTurnAnim2").hide()
+	get_node("../../Page9/PageTurnAnim2").hide()
+	get_node("../../PageFin/PageTurnAnim2").hide()
 	# Connections
 	get_node("../../Page1/ToRight").corps_detecte.connect(_move_anim)
 	get_node("../../Page1/ToRight2").corps_detecte.connect(_move_anim)
@@ -30,10 +33,16 @@ func _ready() -> void:
 	get_node("../../Page7/ToRight").corps_detecte.connect(_move_anim)
 	get_node("../../Page7/ToRight2").corps_detecte.connect(_move_anim)
 	get_node("../../Page8/ToRight").corps_detecte.connect(_move_anim)
+	get_node("../../Page8/ToRight2").corps_detecte.connect(_move_anim)
+	get_node("../../Page9/ToRight").corps_detecte.connect(_move_anim)
+	get_node("../../Page9/ToRight2").corps_detecte.connect(_move_anim)
+	get_node("../../PageFin/ZoneFin").corps_detecte.connect(_theend)
 
+func _theend():
+	fin = true
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _physics_process(_delta: float) -> void:
-	if Input.is_action_just_pressed("turn_page_p"):
+	if Input.is_action_just_pressed("turn_page_p") and not fin:
 		if recto:
 			flip_h = false
 			recto = false
@@ -198,6 +207,26 @@ func _physics_process(_delta: float) -> void:
 				get_node("../../Page9/PageTurnAnim2").show()
 				get_node("../../Page9/PageTurnAnim2").play("PageTurn2")
 				get_node("../../Page9/PageTurnAnim2/AnimationPlayer2").play("move_anim_left_2")
+		elif page == 17:
+			if !recto:
+				get_node("../../Page9/PageTurnAnim").show()
+				get_node("../../Page9/PageTurnAnim").play("PageTurn")
+				get_node("../../Page9/PageTurnAnim/AnimationPlayer").play("move_anim_right")
+			else:
+				get_node("../../Page9/PageTurnAnim").show()
+				get_node("../../Page9/PageTurnAnim").play("PageTurn")
+				get_node("../../Page9/PageTurnAnim/AnimationPlayer").play("move_anim_left")
+		elif page == 18:
+			if !recto:
+				get_node("../../PageFin/PageTurnAnim2").flip_h = false
+				get_node("../../PageFin/PageTurnAnim2").show()
+				get_node("../../PageFin/PageTurnAnim2").play("PageTurn2")
+				get_node("../../PageFin/PageTurnAnim2/AnimationPlayer2").play("move_anim_right_2")
+			else:
+				get_node("../../PageFin/PageTurnAnim2").flip_h = true
+				get_node("../../PageFin/PageTurnAnim2").show()
+				get_node("../../PageFin/PageTurnAnim2").play("PageTurn2")
+				get_node("../../PageFin/PageTurnAnim2/AnimationPlayer2").play("move_anim_left_2")
 
 func _on_animation_finished() -> void:
 	hide() # Recache quand l'anim est terminée
@@ -213,6 +242,7 @@ func _on_page_turn_anim_2_animation_finished() -> void:
 	get_node("../../Page7/PageTurnAnim2").hide()
 	get_node("../../Page8/PageTurnAnim2").hide()
 	get_node("../../Page9/PageTurnAnim2").hide()
+	get_node("../../Page10/PageTurnAnim2").hide()
 
 func _move_anim():
 	page += 1

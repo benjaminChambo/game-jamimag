@@ -37,6 +37,9 @@ func _ready():
 	get_node("../Page7/ToRight").corps_detecte.connect(_go_right)
 	get_node("../Page7/ToRight2").corps_detecte.connect(_go_right)
 	get_node("../Page8/ToRight").corps_detecte.connect(_go_right)
+	get_node("../Page8/ToRight2").corps_detecte.connect(_go_right)
+	get_node("../Page9/ToRight").corps_detecte.connect(_go_right)
+	get_node("../Page9/ToRight2").corps_detecte.connect(_go_right)
 
 func _go_right():
 	suivre_joueur = false

@@ -1095,7 +1095,7 @@ _data = {
 }
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_5lnxq"]
-size = Vector2(3484.999, 1830.0002)
+size = Vector2(3661.9995, 1830.0002)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_cyvqa"]
 size = Vector2(68, 2066.9998)
@@ -3009,10 +3009,10 @@ position = Vector2(1828, -3292)
 [node name="Spike_killzone19" parent="Page7" unique_id=936492077 instance=ExtResource("56_0unok")]
 position = Vector2(2205, -3292)
 
-[node name="Page7bis" parent="." unique_id=1160150454 instance=ExtResource("2_l22gy")]
+[node name="Page8" parent="." unique_id=1160150454 instance=ExtResource("2_l22gy")]
 position = Vector2(50886, -2123)
 
-[node name="PageTurnAnim" type="AnimatedSprite2D" parent="Page7bis" unique_id=942034310]
+[node name="PageTurnAnim" type="AnimatedSprite2D" parent="Page8" unique_id=942034310]
 z_index = -1
 position = Vector2(-2598, -2813)
 scale = Vector2(8.582316, 3.6867337)
@@ -3020,10 +3020,10 @@ sprite_frames = SubResource("SpriteFrames_d7522")
 animation = &"PageTurn"
 script = ExtResource("3_2ru4x")
 
-[node name="AnimationPlayer" type="AnimationPlayer" parent="Page7bis/PageTurnAnim" unique_id=1169233691]
+[node name="AnimationPlayer" type="AnimationPlayer" parent="Page8/PageTurnAnim" unique_id=1169233691]
 libraries/ = SubResource("AnimationLibrary_2ru4x")
 
-[node name="PageTurnAnim2" type="AnimatedSprite2D" parent="Page7bis" unique_id=1665103654]
+[node name="PageTurnAnim2" type="AnimatedSprite2D" parent="Page8" unique_id=1665103654]
 z_index = -1
 position = Vector2(-6067, -2813)
 scale = Vector2(8.58, 3.68)
@@ -3032,124 +3032,124 @@ animation = &"PageTurn2"
 frame = 11
 frame_progress = 1.0
 
-[node name="AnimationPlayer2" type="AnimationPlayer" parent="Page7bis/PageTurnAnim2" unique_id=376561936]
+[node name="AnimationPlayer2" type="AnimationPlayer" parent="Page8/PageTurnAnim2" unique_id=376561936]
 libraries/ = SubResource("AnimationLibrary_lifao")
 
-[node name="TML_froid" type="TileMapLayer" parent="Page7bis" unique_id=1651363245]
+[node name="TML_froid" type="TileMapLayer" parent="Page8" unique_id=1651363245]
 z_index = 1
 tile_set = SubResource("TileSet_um2sp")
 
-[node name="FondFroid7" type="Sprite2D" parent="Page7bis/TML_froid" unique_id=871029525]
+[node name="FondFroid8" type="Sprite2D" parent="Page8/TML_froid" unique_id=871029525]
 z_index = -2
 position = Vector2(-2616, -2819)
 scale = Vector2(8.704296, 3.6850557)
 texture = ExtResource("3_i0y3o")
 
-[node name="TML_chaud" type="TileMapLayer" parent="Page7bis" unique_id=626826047]
+[node name="TML_chaud" type="TileMapLayer" parent="Page8" unique_id=626826047]
 z_index = 1
 tile_set = SubResource("TileSet_nwg7s")
 
-[node name="FondChaud7" type="Sprite2D" parent="Page7bis/TML_chaud" unique_id=1574329830]
+[node name="FondChaud8" type="Sprite2D" parent="Page8/TML_chaud" unique_id=1574329830]
 z_index = -2
 position = Vector2(860, -2821)
 scale = Vector2(8.657442, 3.6860814)
 texture = ExtResource("4_0c7d2")
 
-[node name="PageTurnSFX" type="AudioStreamPlayer2D" parent="Page7bis" unique_id=716500387]
+[node name="PageTurnSFX" type="AudioStreamPlayer2D" parent="Page8" unique_id=716500387]
 stream = ExtResource("3_1gikw")
 max_distance = 2e+18
 attenuation = 1e-14
 bus = &"SFX"
 
-[node name="PageTurnSFX2" type="AudioStreamPlayer2D" parent="Page7bis" unique_id=1228649369]
+[node name="PageTurnSFX2" type="AudioStreamPlayer2D" parent="Page8" unique_id=1228649369]
 stream = ExtResource("4_gux8m")
 max_distance = 2e+18
 attenuation = 1e-14
 bus = &"SFX"
 
-[node name="PageTurnSFX3" type="AudioStreamPlayer2D" parent="Page7bis" unique_id=1927722546]
+[node name="PageTurnSFX3" type="AudioStreamPlayer2D" parent="Page8" unique_id=1927722546]
 stream = ExtResource("6_nwg7s")
 max_distance = 2e+18
 attenuation = 1e-14
 bus = &"SFX"
 
-[node name="PageTurnSFX4" type="AudioStreamPlayer2D" parent="Page7bis" unique_id=1397406409]
+[node name="PageTurnSFX4" type="AudioStreamPlayer2D" parent="Page8" unique_id=1397406409]
 stream = ExtResource("7_3lyba")
 max_distance = 2e+18
 attenuation = 1e-14
 bus = &"SFX"
 
-[node name="PageTurnSFX5" type="AudioStreamPlayer2D" parent="Page7bis" unique_id=1377847027]
+[node name="PageTurnSFX5" type="AudioStreamPlayer2D" parent="Page8" unique_id=1377847027]
 stream = ExtResource("8_bd8q8")
 max_distance = 2e+18
 attenuation = 1e-14
 bus = &"SFX"
 
-[node name="PageTurnSFX6" type="AudioStreamPlayer2D" parent="Page7bis" unique_id=1539840366]
+[node name="PageTurnSFX6" type="AudioStreamPlayer2D" parent="Page8" unique_id=1539840366]
 stream = ExtResource("9_jryrq")
 max_distance = 2e+18
 attenuation = 1e-14
 bus = &"SFX"
 
-[node name="ToRight" type="Area2D" parent="Page7bis" unique_id=990036857]
+[node name="ToRight" type="Area2D" parent="Page8" unique_id=990036857]
 script = ExtResource("7_ih0dn")
 
-[node name="ChangeCamArea" type="CollisionShape2D" parent="Page7bis/ToRight" unique_id=391620712]
+[node name="ChangeCamArea" type="CollisionShape2D" parent="Page8/ToRight" unique_id=391620712]
 position = Vector2(792.5, -2810)
 shape = SubResource("RectangleShape2D_3lyba")
 script = ExtResource("8_i6fb1")
 
-[node name="InvisibleBarrier" type="AnimatableBody2D" parent="Page7bis" unique_id=260124730]
+[node name="InvisibleBarrier" type="AnimatableBody2D" parent="Page8" unique_id=260124730]
 
-[node name="Barrier" type="CollisionShape2D" parent="Page7bis/InvisibleBarrier" unique_id=22134264]
+[node name="Barrier" type="CollisionShape2D" parent="Page8/InvisibleBarrier" unique_id=22134264]
 position = Vector2(753.5, -2772)
 shape = SubResource("RectangleShape2D_spqry")
 script = ExtResource("9_nwg7s")
 
-[node name="Reboot" type="Area2D" parent="Page7bis" unique_id=96908658]
+[node name="Reboot" type="Area2D" parent="Page8" unique_id=96908658]
 script = ExtResource("10_i6fb1")
 
-[node name="RebootArea" type="CollisionShape2D" parent="Page7bis/Reboot" unique_id=430850485]
+[node name="RebootArea" type="CollisionShape2D" parent="Page8/Reboot" unique_id=430850485]
 position = Vector2(725.75, -2809)
 shape = SubResource("RectangleShape2D_4newj")
 
-[node name="ToRight2" type="Area2D" parent="Page7bis" unique_id=1034229094]
+[node name="ToRight2" type="Area2D" parent="Page8" unique_id=1034229094]
 script = ExtResource("7_ih0dn")
 
-[node name="ChangeCamArea" type="CollisionShape2D" parent="Page7bis/ToRight2" unique_id=1560188778]
+[node name="ChangeCamArea" type="CollisionShape2D" parent="Page8/ToRight2" unique_id=1560188778]
 position = Vector2(4184.5, -2810)
 shape = SubResource("RectangleShape2D_3lyba")
 script = ExtResource("8_i6fb1")
 
-[node name="InvisibleBarrier2" type="AnimatableBody2D" parent="Page7bis" unique_id=1881601481]
+[node name="InvisibleBarrier2" type="AnimatableBody2D" parent="Page8" unique_id=1881601481]
 
-[node name="Barrier" type="CollisionShape2D" parent="Page7bis/InvisibleBarrier2" unique_id=1351229065]
+[node name="Barrier" type="CollisionShape2D" parent="Page8/InvisibleBarrier2" unique_id=1351229065]
 position = Vector2(4145.5, -2772)
 shape = SubResource("RectangleShape2D_spqry")
 script = ExtResource("9_nwg7s")
 
-[node name="Reboot2" type="Area2D" parent="Page7bis" unique_id=2039162352]
+[node name="Reboot2" type="Area2D" parent="Page8" unique_id=2039162352]
 script = ExtResource("10_i6fb1")
 
-[node name="RebootArea" type="CollisionShape2D" parent="Page7bis/Reboot2" unique_id=527739216]
+[node name="RebootArea" type="CollisionShape2D" parent="Page8/Reboot2" unique_id=527739216]
 position = Vector2(4117.75, -2809)
 shape = SubResource("RectangleShape2D_4newj")
 
-[node name="Page8" parent="." unique_id=1772969845 instance=ExtResource("2_l22gy")]
+[node name="Page9" parent="." unique_id=1772969845 instance=ExtResource("2_l22gy")]
 position = Vector2(57826, -2136)
 
-[node name="PageTurnAnim" type="AnimatedSprite2D" parent="Page8" unique_id=1148783512]
-z_index = -1
+[node name="PageTurnAnim" type="AnimatedSprite2D" parent="Page9" unique_id=1148783512]
+z_index = 3
 position = Vector2(-2598, -2813)
 scale = Vector2(8.582316, 3.6867337)
 sprite_frames = SubResource("SpriteFrames_d7522")
 animation = &"PageTurn"
 script = ExtResource("3_2ru4x")
 
-[node name="AnimationPlayer" type="AnimationPlayer" parent="Page8/PageTurnAnim" unique_id=1433853814]
+[node name="AnimationPlayer" type="AnimationPlayer" parent="Page9/PageTurnAnim" unique_id=1433853814]
 libraries/ = SubResource("AnimationLibrary_2ru4x")
 
-[node name="PageTurnAnim2" type="AnimatedSprite2D" parent="Page8" unique_id=1626814069]
+[node name="PageTurnAnim2" type="AnimatedSprite2D" parent="Page9" unique_id=1626814069]
 z_index = -1
 position = Vector2(-6067, -2813)
 scale = Vector2(8.58, 3.68)
@@ -3158,114 +3158,115 @@ animation = &"PageTurn2"
 frame = 11
 frame_progress = 1.0
 
-[node name="AnimationPlayer2" type="AnimationPlayer" parent="Page8/PageTurnAnim2" unique_id=337007371]
+[node name="AnimationPlayer2" type="AnimationPlayer" parent="Page9/PageTurnAnim2" unique_id=337007371]
 libraries/ = SubResource("AnimationLibrary_lifao")
 
-[node name="TML_froid" type="TileMapLayer" parent="Page8" unique_id=2097474094]
+[node name="TML_froid" type="TileMapLayer" parent="Page9" unique_id=2097474094]
 z_index = 1
 tile_set = SubResource("TileSet_um2sp")
 
-[node name="FondFroid7" type="Sprite2D" parent="Page8/TML_froid" unique_id=1962957810]
+[node name="FondFroid9" type="Sprite2D" parent="Page9/TML_froid" unique_id=1962957810]
 z_index = -2
 position = Vector2(-2616, -2819)
 scale = Vector2(8.704296, 3.6850557)
 texture = ExtResource("3_i0y3o")
 
-[node name="TML_chaud" type="TileMapLayer" parent="Page8" unique_id=755040359]
+[node name="TML_chaud" type="TileMapLayer" parent="Page9" unique_id=755040359]
 z_index = 1
 tile_set = SubResource("TileSet_nwg7s")
 
-[node name="FondChaud7" type="Sprite2D" parent="Page8/TML_chaud" unique_id=1098764586]
+[node name="FondChaud9" type="Sprite2D" parent="Page9/TML_chaud" unique_id=1098764586]
 z_index = -2
 position = Vector2(860, -2821)
 scale = Vector2(8.657442, 3.6860814)
 texture = ExtResource("4_0c7d2")
 
-[node name="PageTurnSFX" type="AudioStreamPlayer2D" parent="Page8" unique_id=1781753974]
+[node name="PageTurnSFX" type="AudioStreamPlayer2D" parent="Page9" unique_id=1781753974]
 stream = ExtResource("3_1gikw")
 max_distance = 2e+18
 attenuation = 1e-14
 bus = &"SFX"
 
-[node name="PageTurnSFX2" type="AudioStreamPlayer2D" parent="Page8" unique_id=1843039573]
+[node name="PageTurnSFX2" type="AudioStreamPlayer2D" parent="Page9" unique_id=1843039573]
 stream = ExtResource("4_gux8m")
 max_distance = 2e+18
 attenuation = 1e-14
 bus = &"SFX"
 
-[node name="PageTurnSFX3" type="AudioStreamPlayer2D" parent="Page8" unique_id=683421966]
+[node name="PageTurnSFX3" type="AudioStreamPlayer2D" parent="Page9" unique_id=683421966]
 stream = ExtResource("6_nwg7s")
 max_distance = 2e+18
 attenuation = 1e-14
 bus = &"SFX"
 
-[node name="PageTurnSFX4" type="AudioStreamPlayer2D" parent="Page8" unique_id=1597413288]
+[node name="PageTurnSFX4" type="AudioStreamPlayer2D" parent="Page9" unique_id=1597413288]
 stream = ExtResource("7_3lyba")
 max_distance = 2e+18
 attenuation = 1e-14
 bus = &"SFX"
 
-[node name="PageTurnSFX5" type="AudioStreamPlayer2D" parent="Page8" unique_id=273325405]
+[node name="PageTurnSFX5" type="AudioStreamPlayer2D" parent="Page9" unique_id=273325405]
 stream = ExtResource("8_bd8q8")
 max_distance = 2e+18
 attenuation = 1e-14
 bus = &"SFX"
 
-[node name="PageTurnSFX6" type="AudioStreamPlayer2D" parent="Page8" unique_id=443759077]
+[node name="PageTurnSFX6" type="AudioStreamPlayer2D" parent="Page9" unique_id=443759077]
 stream = ExtResource("9_jryrq")
 max_distance = 2e+18
 attenuation = 1e-14
 bus = &"SFX"
 
-[node name="ToRight" type="Area2D" parent="Page8" unique_id=1387690428]
+[node name="ToRight" type="Area2D" parent="Page9" unique_id=1387690428]
 script = ExtResource("7_ih0dn")
 
-[node name="ChangeCamArea" type="CollisionShape2D" parent="Page8/ToRight" unique_id=802954261]
+[node name="ChangeCamArea" type="CollisionShape2D" parent="Page9/ToRight" unique_id=802954261]
 position = Vector2(792.5, -2810)
 shape = SubResource("RectangleShape2D_3lyba")
 script = ExtResource("8_i6fb1")
 
-[node name="InvisibleBarrier" type="AnimatableBody2D" parent="Page8" unique_id=69463840]
+[node name="InvisibleBarrier" type="AnimatableBody2D" parent="Page9" unique_id=69463840]
 
-[node name="Barrier" type="CollisionShape2D" parent="Page8/InvisibleBarrier" unique_id=2042125145]
+[node name="Barrier" type="CollisionShape2D" parent="Page9/InvisibleBarrier" unique_id=2042125145]
 position = Vector2(753.5, -2772)
 shape = SubResource("RectangleShape2D_spqry")
 script = ExtResource("9_nwg7s")
 
-[node name="Reboot" type="Area2D" parent="Page8" unique_id=1744522762]
+[node name="Reboot" type="Area2D" parent="Page9" unique_id=1744522762]
 script = ExtResource("10_i6fb1")
 
-[node name="RebootArea" type="CollisionShape2D" parent="Page8/Reboot" unique_id=1413222403]
+[node name="RebootArea" type="CollisionShape2D" parent="Page9/Reboot" unique_id=1413222403]
 position = Vector2(725.75, -2809)
 shape = SubResource("RectangleShape2D_4newj")
 
-[node name="ToRight2" type="Area2D" parent="Page8" unique_id=1937044673]
+[node name="ToRight2" type="Area2D" parent="Page9" unique_id=1937044673]
 script = ExtResource("7_ih0dn")
 
-[node name="ChangeCamArea" type="CollisionShape2D" parent="Page8/ToRight2" unique_id=322177949]
+[node name="ChangeCamArea" type="CollisionShape2D" parent="Page9/ToRight2" unique_id=322177949]
 position = Vector2(4184.5, -2810)
 shape = SubResource("RectangleShape2D_3lyba")
 script = ExtResource("8_i6fb1")
 
-[node name="InvisibleBarrier2" type="AnimatableBody2D" parent="Page8" unique_id=2081707371]
+[node name="InvisibleBarrier2" type="AnimatableBody2D" parent="Page9" unique_id=2081707371]
 
-[node name="Barrier" type="CollisionShape2D" parent="Page8/InvisibleBarrier2" unique_id=1142678791]
+[node name="Barrier" type="CollisionShape2D" parent="Page9/InvisibleBarrier2" unique_id=1142678791]
 position = Vector2(4145.5, -2772)
 shape = SubResource("RectangleShape2D_spqry")
 script = ExtResource("9_nwg7s")
 
-[node name="Reboot2" type="Area2D" parent="Page8" unique_id=1853209193]
+[node name="Reboot2" type="Area2D" parent="Page9" unique_id=1853209193]
 script = ExtResource("10_i6fb1")
 
-[node name="RebootArea" type="CollisionShape2D" parent="Page8/Reboot2" unique_id=1687746460]
+[node name="RebootArea" type="CollisionShape2D" parent="Page9/Reboot2" unique_id=1687746460]
 position = Vector2(4117.75, -2809)
 shape = SubResource("RectangleShape2D_4newj")
 
 [node name="PageFin" parent="." unique_id=1278131795 instance=ExtResource("2_l22gy")]
-position = Vector2(64823, -77)
+position = Vector2(64771, -2148)
+script = ExtResource("27_4fpbf")
 
 [node name="PageTurnAnim" type="AnimatedSprite2D" parent="PageFin" unique_id=1108418733]
-z_index = -1
+z_index = 3
 position = Vector2(-2598, -2813)
 scale = Vector2(8.582316, 3.6867337)
 sprite_frames = SubResource("SpriteFrames_d7522")
@@ -3276,7 +3277,7 @@ script = ExtResource("3_2ru4x")
 libraries/ = SubResource("AnimationLibrary_2ru4x")
 
 [node name="PageTurnAnim2" type="AnimatedSprite2D" parent="PageFin" unique_id=136937]
-z_index = -1
+z_index = 3
 position = Vector2(-6067, -2813)
 scale = Vector2(8.58, 3.68)
 sprite_frames = SubResource("SpriteFrames_evhq4")
@@ -3291,21 +3292,11 @@ libraries/ = SubResource("AnimationLibrary_lifao")
 z_index = 1
 tile_set = SubResource("TileSet_um2sp")
 
-[node name="FondFroid7" type="Sprite2D" parent="PageFin/TML_froid" unique_id=785271748]
+[node name="FondFroidFin" type="Sprite2D" parent="PageFin/TML_froid" unique_id=785271748]
 z_index = -2
 position = Vector2(-2616, -2819)
 scale = Vector2(8.704296, 3.6850557)
 texture = ExtResource("3_i0y3o")
-
-[node name="TML_chaud" type="TileMapLayer" parent="PageFin" unique_id=1024505614]
-z_index = 1
-tile_set = SubResource("TileSet_nwg7s")
-
-[node name="FondChaud7" type="Sprite2D" parent="PageFin/TML_chaud" unique_id=626186586]
-z_index = -2
-position = Vector2(860, -2821)
-scale = Vector2(8.657442, 3.6860814)
-texture = ExtResource("4_0c7d2")
 
 [node name="PageTurnSFX" type="AudioStreamPlayer2D" parent="PageFin" unique_id=895596304]
 stream = ExtResource("3_1gikw")
@@ -3343,103 +3334,32 @@ max_distance = 2e+18
 attenuation = 1e-14
 bus = &"SFX"
 
-[node name="ToRight" type="Area2D" parent="PageFin" unique_id=641402053]
+[node name="ZoneFin" type="Area2D" parent="PageFin" unique_id=1603991613]
+position = Vector2(-3622, 35)
 script = ExtResource("7_ih0dn")
 
-[node name="ChangeCamArea" type="CollisionShape2D" parent="PageFin/ToRight" unique_id=1484389392]
-position = Vector2(792.5, -2810)
-shape = SubResource("RectangleShape2D_3lyba")
-script = ExtResource("8_i6fb1")
-
-[node name="InvisibleBarrier" type="AnimatableBody2D" parent="PageFin" unique_id=645340082]
-
-[node name="Barrier" type="CollisionShape2D" parent="PageFin/InvisibleBarrier" unique_id=1313155680]
-position = Vector2(753.5, -2772)
-shape = SubResource("RectangleShape2D_spqry")
-script = ExtResource("9_nwg7s")
-
-[node name="Reboot" type="Area2D" parent="PageFin" unique_id=1548267447]
-script = ExtResource("10_i6fb1")
-
-[node name="RebootArea" type="CollisionShape2D" parent="PageFin/Reboot" unique_id=1702505778]
-position = Vector2(725.75, -2809)
-shape = SubResource("RectangleShape2D_4newj")
-
-[node name="ToRight2" type="Area2D" parent="PageFin" unique_id=1083568434]
-script = ExtResource("7_ih0dn")
-
-[node name="ChangeCamArea" type="CollisionShape2D" parent="PageFin/ToRight2" unique_id=870067003]
-position = Vector2(4184.5, -2810)
-shape = SubResource("RectangleShape2D_3lyba")
-script = ExtResource("8_i6fb1")
-
-[node name="InvisibleBarrier2" type="AnimatableBody2D" parent="PageFin" unique_id=2057792542]
-
-[node name="Barrier" type="CollisionShape2D" parent="PageFin/InvisibleBarrier2" unique_id=896152993]
-position = Vector2(4145.5, -2772)
-shape = SubResource("RectangleShape2D_spqry")
-script = ExtResource("9_nwg7s")
-
-[node name="Reboot2" type="Area2D" parent="PageFin" unique_id=1015452088]
-script = ExtResource("10_i6fb1")
-
-[node name="RebootArea" type="CollisionShape2D" parent="PageFin/Reboot2" unique_id=425398041]
-position = Vector2(4117.75, -2809)
-shape = SubResource("RectangleShape2D_4newj")
-
-[node name="Page9" parent="." unique_id=476906412 instance=ExtResource("2_l22gy")]
-position = Vector2(64868, 2415)
-script = ExtResource("27_4fpbf")
-
-[node name="PageTurnAnim2" type="AnimatedSprite2D" parent="Page9" unique_id=1165774329]
-z_index = -1
-position = Vector2(-6067, -2813)
-scale = Vector2(8.58, 3.68)
-sprite_frames = SubResource("SpriteFrames_evhq4")
-animation = &"PageTurn2"
-frame = 11
-frame_progress = 1.0
-
-[node name="AnimationPlayer2" type="AnimationPlayer" parent="Page9/PageTurnAnim2" unique_id=1990879235]
-libraries/ = SubResource("AnimationLibrary_lifao")
-
-[node name="ZoneFin" type="Area2D" parent="Page9" unique_id=729776269]
-position = Vector2(-7126, 4)
-script = ExtResource("7_ih0dn")
-
-[node name="ZoneFinCol" type="CollisionShape2D" parent="Page9/ZoneFin" unique_id=705796871]
-position = Vector2(2780.5, -2849)
+[node name="ZoneFinCol" type="CollisionShape2D" parent="PageFin/ZoneFin" unique_id=2045039970]
+position = Vector2(2692, -2849)
 shape = SubResource("RectangleShape2D_5lnxq")
 
-[node name="Fleur" type="Node2D" parent="Page9" unique_id=1125311025]
-position = Vector2(-3076, -2714)
+[node name="Fleur" type="Node2D" parent="PageFin" unique_id=1954608095]
+position = Vector2(294, -2714)
 script = ExtResource("28_kqgj7")
 
-[node name="Manuscrit" type="Sprite2D" parent="Page9" unique_id=716054503]
-position = Vector2(-4765, -3046)
+[node name="Manuscrit" type="Sprite2D" parent="PageFin" unique_id=167161163]
+position = Vector2(-1281, -3046)
 scale = Vector2(1.32, 1.139045)
 texture = ExtResource("29_kqgj7")
 
-[node name="End" type="AudioStreamPlayer2D" parent="Page9" unique_id=1551726771]
+[node name="End" type="AudioStreamPlayer2D" parent="PageFin" unique_id=510920330]
 stream = ExtResource("28_2u3xq")
 max_distance = 999999.0
 attenuation = -1e-06
 
-[node name="TML_froid" type="TileMapLayer" parent="Page9" unique_id=229816218]
-z_index = 1
-tile_map_data = PackedByteArray("AACh/9//AQABAAAAAACi/9//AQABAAAAAACj/9//AQABAAAAAACk/9//AQABAAAAAACl/9//AQABAAAAAACm/9//AQABAAAAAACn/9//AQABAAAAAACo/9//AQABAAAAAACp/9//AQABAAAAAACq/9//AQABAAAAAACr/9//AQABAAAAAACs/9//AQABAAAAAACt/9//AQABAAAAAACu/9//AQABAAAAAACv/9//AQABAAAAAACw/9//AQABAAAAAACx/9//AQABAAAAAACy/9//AQABAAAAAACz/9//AQABAAAAAAC0/9//AQABAAAAAAC1/9//AQABAAAAAAC2/9//AQABAAAAAAC3/9//AQABAAAAAAC4/9//AQABAAAAAAC5/9//AQABAAAAAAC6/9//AQABAAAAAAC7/9//AQABAAAAAAC8/9//AQABAAAAAAC9/9//AQABAAAAAAC+/9//AQABAAAAAAC//9//AQABAAAAAADA/9//AQABAAAAAADB/9//AQABAAAAAADC/9//AQABAAAAAADD/9//AQABAAAAAADE/9//AQABAAAAAADF/9//AQABAAAAAADG/9//AQABAAAAAADH/9//AQABAAAAAADI/9//AQABAAAAAADJ/9//AQABAAAAAADK/9//AQABAAAAAADL/9//AQABAAAAAADM/9//AQABAAAAAADN/9//AQABAAAAAADO/9//AQABAAAAAADP/9//AQABAAAAAADQ/9//AQABAAAAAADR/9//AQABAAAAAADS/9//AQABAAAAAADT/9//AQABAAAAAADU/9//AQABAAAAAADV/9//AQABAAAAAADW/9//AQABAAAAAADW/+D/AQABAAEAAADV/+D/AQABAAEAAADU/+D/AQABAAEAAADT/+D/AQABAAEAAADS/+D/AQABAAEAAADR/+D/AQABAAEAAADQ/+D/AQABAAEAAADP/+D/AQABAAEAAADO/+D/AQABAAEAAADN/+D/AQABAAEAAADM/+D/AQABAAEAAADL/+D/AQABAAEAAADK/+D/AQABAAEAAAC9/+D/AQABAAEAAAC+/+D/AQABAAEAAAC//+D/AQABAAEAAADA/+D/AQABAAEAAADB/+D/AQABAAEAAADC/+D/AQABAAEAAADD/+D/AQABAAEAAADE/+D/AQABAAEAAADF/+D/AQABAAEAAADG/+D/AQABAAEAAADH/+D/AQABAAEAAADI/+D/AQABAAEAAADJ/+D/AQABAAEAAACw/+D/AQABAAEAAACx/+D/AQABAAEAAACy/+D/AQABAAEAAACz/+D/AQABAAEAAAC0/+D/AQABAAEAAAC1/+D/AQABAAEAAAC2/+D/AQABAAEAAAC3/+D/AQABAAEAAAC4/+D/AQABAAEAAAC5/+D/AQABAAEAAAC6/+D/AQABAAEAAAC7/+D/AQABAAEAAAC8/+D/AQABAAEAAACj/+D/AQABAAEAAACk/+D/AQABAAEAAACl/+D/AQABAAEAAACm/+D/AQABAAEAAACn/+D/AQABAAEAAACo/+D/AQABAAEAAACp/+D/AQABAAEAAACq/+D/AQABAAEAAACr/+D/AQABAAEAAACs/+D/AQABAAEAAACt/+D/AQABAAEAAACu/+D/AQABAAEAAACv/+D/AQABAAEAAACj/+H/AQABAAEAAACk/+H/AQABAAEAAACl/+H/AQABAAEAAACm/+H/AQABAAEAAACn/+H/AQABAAEAAACo/+H/AQABAAEAAACp/+H/AQABAAEAAACq/+H/AQABAAEAAACr/+H/AQABAAEAAACs/+H/AQABAAEAAACt/+H/AQABAAEAAACu/+H/AQABAAEAAACv/+H/AQABAAEAAACw/+H/AQABAAEAAACx/+H/AQABAAEAAACy/+H/AQABAAEAAACz/+H/AQABAAEAAAC0/+H/AQABAAEAAAC1/+H/AQABAAEAAAC2/+H/AQABAAEAAAC3/+H/AQABAAEAAAC4/+H/AQABAAEAAAC5/+H/AQABAAEAAAC6/+H/AQABAAEAAAC7/+H/AQABAAEAAAC8/+H/AQABAAEAAADK/+H/AQABAAEAAADL/+H/AQABAAEAAADM/+H/AQABAAEAAADN/+H/AQABAAEAAADO/+H/AQABAAEAAADP/+H/AQABAAEAAADQ/+H/AQABAAEAAADR/+H/AQABAAEAAADS/+H/AQABAAEAAADT/+H/AQABAAEAAADU/+H/AQABAAEAAADV/+H/AQABAAEAAADW/+H/AQABAAEAAAC9/+H/AQABAAEAAAC+/+H/AQABAAEAAAC//+H/AQABAAEAAADA/+H/AQABAAEAAADB/+H/AQABAAEAAADC/+H/AQABAAEAAADD/+H/AQABAAEAAADE/+H/AQABAAEAAADF/+H/AQABAAEAAADG/+H/AQABAAEAAADH/+H/AQABAAEAAADI/+H/AQABAAEAAADJ/+H/AQABAAEAAACh/+D/AQABAAEAAACi/+D/AQABAAEAAACi/+H/AQABAAEAAACh/+H/AQABAAEAAAA=")
-tile_set = SubResource("TileSet_um2sp")
-
-[node name="FondFroid9" type="Sprite2D" parent="Page9/TML_froid" unique_id=1371643923]
-z_index = -2
-position = Vector2(-2616, -2819)
-scale = Vector2(8.704296, 3.6850557)
-texture = ExtResource("3_i0y3o")
-
-[node name="CanvasLayer" type="CanvasLayer" parent="Page9" unique_id=871078210]
+[node name="CanvasLayer" type="CanvasLayer" parent="PageFin" unique_id=1092030933]
 layer = 10
 
-[node name="ColorRect" type="ColorRect" parent="Page9/CanvasLayer" unique_id=851606629]
+[node name="ColorRect" type="ColorRect" parent="PageFin/CanvasLayer" unique_id=1392172534]
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
@@ -3447,7 +3367,7 @@ grow_horizontal = 2
 grow_vertical = 2
 color = Color(0, 0, 0, 0)
 
-[node name="TexteFin" type="Label" parent="Page9/CanvasLayer" unique_id=1781014081]
+[node name="TexteFin" type="Label" parent="PageFin/CanvasLayer" unique_id=366898467]
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
@@ -3458,7 +3378,7 @@ text = "Vous avez tourné la page."
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="Crédits" type="RichTextLabel" parent="Page9/CanvasLayer" unique_id=710741786]
+[node name="Crédits" type="RichTextLabel" parent="PageFin/CanvasLayer" unique_id=2114544873]
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
@@ -3469,45 +3389,10 @@ bbcode_enabled = true
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="PageTurnSFX" type="AudioStreamPlayer2D" parent="Page9" unique_id=1365432171]
-stream = ExtResource("3_1gikw")
-max_distance = 2e+18
-attenuation = 1e-14
-bus = &"SFX"
+[node name="DerniereBarriere" type="StaticBody2D" parent="PageFin" unique_id=1169027684]
+position = Vector2(3536, -20)
 
-[node name="PageTurnSFX2" type="AudioStreamPlayer2D" parent="Page9" unique_id=965426635]
-stream = ExtResource("4_gux8m")
-max_distance = 2e+18
-attenuation = 1e-14
-bus = &"SFX"
-
-[node name="PageTurnSFX3" type="AudioStreamPlayer2D" parent="Page9" unique_id=149140466]
-stream = ExtResource("6_nwg7s")
-max_distance = 2e+18
-attenuation = 1e-14
-bus = &"SFX"
-
-[node name="PageTurnSFX4" type="AudioStreamPlayer2D" parent="Page9" unique_id=1990224419]
-stream = ExtResource("7_3lyba")
-max_distance = 2e+18
-attenuation = 1e-14
-bus = &"SFX"
-
-[node name="PageTurnSFX5" type="AudioStreamPlayer2D" parent="Page9" unique_id=781720061]
-stream = ExtResource("8_bd8q8")
-max_distance = 2e+18
-attenuation = 1e-14
-bus = &"SFX"
-
-[node name="PageTurnSFX6" type="AudioStreamPlayer2D" parent="Page9" unique_id=1847796322]
-stream = ExtResource("9_jryrq")
-max_distance = 2e+18
-attenuation = 1e-14
-bus = &"SFX"
-
-[node name="DerniereBarriere" type="StaticBody2D" parent="Page9" unique_id=613869571]
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Page9/DerniereBarriere" unique_id=1293839265]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="PageFin/DerniereBarriere" unique_id=1909057259]
 position = Vector2(-2647, -2781.5)
 shape = SubResource("RectangleShape2D_cyvqa")
 
@@ -3547,10 +3432,9 @@ position = Vector2(47357, -5405)
 [connection signal="animation_finished" from="Page6/PageTurnAnim2" to="Page6/PageTurnAnim" method="_on_page_turn_anim_2_animation_finished"]
 [connection signal="animation_finished" from="Page7/PageTurnAnim" to="Page7/PageTurnAnim" method="_on_animation_finished"]
 [connection signal="animation_finished" from="Page7/PageTurnAnim2" to="Page7/PageTurnAnim" method="_on_page_turn_anim_2_animation_finished"]
-[connection signal="animation_finished" from="Page7bis/PageTurnAnim" to="Page7bis/PageTurnAnim" method="_on_animation_finished"]
-[connection signal="animation_finished" from="Page7bis/PageTurnAnim2" to="Page7bis/PageTurnAnim" method="_on_page_turn_anim_2_animation_finished"]
 [connection signal="animation_finished" from="Page8/PageTurnAnim" to="Page8/PageTurnAnim" method="_on_animation_finished"]
 [connection signal="animation_finished" from="Page8/PageTurnAnim2" to="Page8/PageTurnAnim" method="_on_page_turn_anim_2_animation_finished"]
+[connection signal="animation_finished" from="Page9/PageTurnAnim" to="Page9/PageTurnAnim" method="_on_animation_finished"]
+[connection signal="animation_finished" from="Page9/PageTurnAnim2" to="Page9/PageTurnAnim" method="_on_page_turn_anim_2_animation_finished"]
 [connection signal="animation_finished" from="PageFin/PageTurnAnim" to="PageFin/PageTurnAnim" method="_on_animation_finished"]
 [connection signal="animation_finished" from="PageFin/PageTurnAnim2" to="PageFin/PageTurnAnim" method="_on_page_turn_anim_2_animation_finished"]
-[connection signal="finished" from="Page9/End" to="Page9" method="_on_end_finished"]

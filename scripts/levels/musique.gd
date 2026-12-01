@@ -29,6 +29,10 @@ func _ready():
 	$Page7/ToRight.corps_detecte.connect(_gerer_musique)
 	$Page7/ToRight2.corps_detecte.connect(_gerer_musique)
 	$Page8/ToRight.corps_detecte.connect(_gerer_musique)
+	$Page8/ToRight2.corps_detecte.connect(_gerer_musique)
+	$Page9/ToRight.corps_detecte.connect(_gerer_musique)
+	$Page9/ToRight2.corps_detecte.connect(_gerer_musique)
+
 	_gerer_musique()
 
 
