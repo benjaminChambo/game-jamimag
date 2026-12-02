@@ -3,6 +3,7 @@ extends AnimatedSprite2D
 var page = 1
 var recto = true
 var fin = false
+var stop = false
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
@@ -245,5 +246,8 @@ func _on_page_turn_anim_2_animation_finished() -> void:
 	get_node("../../PageFin/PageTurnAnim2").hide()
 
 func _move_anim():
+	stop = true
+	await get_tree().create_timer(3.5).timeout
 	page += 1
 	recto = true
+	stop = false
