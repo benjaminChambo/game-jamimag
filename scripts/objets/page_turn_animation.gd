@@ -41,6 +41,7 @@ func _ready() -> void:
 
 func _theend():
 	fin = true
+
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _physics_process(_delta: float) -> void:
 	if Input.is_action_just_pressed("turn_page_p") and not fin:
@@ -228,10 +229,9 @@ func _physics_process(_delta: float) -> void:
 				get_node("../../PageFin/PageTurnAnim2").show()
 				get_node("../../PageFin/PageTurnAnim2").play("PageTurn2")
 				get_node("../../PageFin/PageTurnAnim2/AnimationPlayer2").play("move_anim_left_2")
-
+				
 func _on_animation_finished() -> void:
 	hide() # Recache quand l'anim est terminée
-	
 
 func _on_page_turn_anim_2_animation_finished() -> void:
 	# Recache quand l'anim 2 est terminée

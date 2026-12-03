@@ -114,7 +114,7 @@ func _physics_process(_delta: float) -> void:
 				get_node("../Page8/TML_froid/FondFroid8").show()
 			elif page == 16 or page == 17:
 				get_node("../Page9/TML_froid/FondFroid9").show()
-			elif page == 18 or page == 19:
+			elif page == 18:
 				get_node("../PageFin/TML_froid/FondFroidFin").show()
 
 

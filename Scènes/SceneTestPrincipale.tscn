@@ -1143,8 +1143,8 @@ vertical_alignment = 1
 
 [node name="FondBois" type="Sprite2D" parent="." unique_id=301622612]
 z_index = -10
-position = Vector2(27137, -4941)
-scale = Vector2(130.92522, 9.882504)
+position = Vector2(30779.43, -4941)
+scale = Vector2(145.762, 9.882504)
 texture = ExtResource("3_t3gjf")
 
 [node name="OuvertureBook" type="AnimatedSprite2D" parent="." unique_id=1745255013]
@@ -3013,7 +3013,7 @@ position = Vector2(2205, -3292)
 position = Vector2(50886, -2111)
 
 [node name="PageTurnAnim" type="AnimatedSprite2D" parent="Page8" unique_id=942034310]
-z_index = -10
+z_index = 3
 position = Vector2(-2598, -2813)
 scale = Vector2(8.582316, 3.6867337)
 sprite_frames = SubResource("SpriteFrames_d7522")
@@ -3158,7 +3158,7 @@ script = ExtResource("3_2ru4x")
 libraries/ = SubResource("AnimationLibrary_2ru4x")
 
 [node name="PageTurnAnim2" type="AnimatedSprite2D" parent="Page9" unique_id=1626814069]
-z_index = -15
+z_index = 3
 position = Vector2(-6067, -2813)
 scale = Vector2(8.58, 3.68)
 sprite_frames = SubResource("SpriteFrames_evhq4")
@@ -3272,17 +3272,6 @@ shape = SubResource("RectangleShape2D_4newj")
 [node name="PageFin" parent="." unique_id=1278131795 instance=ExtResource("2_l22gy")]
 position = Vector2(64771, -2111)
 script = ExtResource("27_4fpbf")
-
-[node name="PageTurnAnim" type="AnimatedSprite2D" parent="PageFin" unique_id=1108418733]
-z_index = 3
-position = Vector2(-2598, -2813)
-scale = Vector2(8.582316, 3.6867337)
-sprite_frames = SubResource("SpriteFrames_d7522")
-animation = &"PageTurn"
-script = ExtResource("3_2ru4x")
-
-[node name="AnimationPlayer" type="AnimationPlayer" parent="PageFin/PageTurnAnim" unique_id=1062602574]
-libraries/ = SubResource("AnimationLibrary_2ru4x")
 
 [node name="PageTurnAnim2" type="AnimatedSprite2D" parent="PageFin" unique_id=136937]
 z_index = 3
@@ -3444,5 +3433,3 @@ position = Vector2(47357, -5405)
 [connection signal="animation_finished" from="Page8/PageTurnAnim2" to="Page8/PageTurnAnim" method="_on_page_turn_anim_2_animation_finished"]
 [connection signal="animation_finished" from="Page9/PageTurnAnim" to="Page9/PageTurnAnim" method="_on_animation_finished"]
 [connection signal="animation_finished" from="Page9/PageTurnAnim2" to="Page9/PageTurnAnim" method="_on_page_turn_anim_2_animation_finished"]
-[connection signal="animation_finished" from="PageFin/PageTurnAnim" to="PageFin/PageTurnAnim" method="_on_animation_finished"]
-[connection signal="animation_finished" from="PageFin/PageTurnAnim2" to="PageFin/PageTurnAnim" method="_on_page_turn_anim_2_animation_finished"]
