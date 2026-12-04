@@ -161,15 +161,21 @@ func _physics_process(delta: float) -> void:
 	
 	# Add the gravity.
 	if !is_dashing:
-		if !is_on_floor() and velocity.y > 0 and is_on_wall() and page >= LIMITE_WALL_JUMP:
+		if !is_on_floor() and is_on_wall() and page >= LIMITE_WALL_JUMP:
 			if get_wall_normal().x > 0 and Input.is_action_pressed("left_q"):
 				look_dir_x = -1
 				wall_coyote = WALL_COYOTE_TIME
-				velocity.y = WALL_GRAVITY * delta
+				if velocity.y > 0:
+					velocity.y = WALL_GRAVITY * delta
+				else:
+					velocity += gravity * delta
 			elif get_wall_normal().x < 0 and Input.is_action_pressed("right_d"):
 				look_dir_x = 1
 				wall_coyote = WALL_COYOTE_TIME
-				velocity.y = WALL_GRAVITY * delta
+				if velocity.y > 0:
+					velocity.y = WALL_GRAVITY * delta
+				else:
+					velocity += gravity * delta
 			elif velocity.y:
 				velocity += gravity * delta
 				wall_coyote -= delta
