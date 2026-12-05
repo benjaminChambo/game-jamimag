@@ -32,8 +32,10 @@ func _stop():
 
 @onready var animated_sprite: AnimatedSprite2D = $AnimatedSprite2D
 
-const LIMITE_DASH = 0 #12
-const LIMITE_WALL_JUMP = 0 #8
+const MAXIMUM_GRAVITY = 2000
+
+const LIMITE_DASH = 12
+const LIMITE_WALL_JUMP = 8
 
 const SPEED = 500.0
 const JUMP_VELOCITY = -1000.0
@@ -110,9 +112,15 @@ func respawn():
 	elif page == 14:
 		self.global_position = Vector2(44988.0, -5294.0)
 	elif page == 15:
-		self.global_position = Vector2(48487.0, -5520.0)
+		self.global_position = Vector2(48487.0, -5480.0)
+	elif page == 16:
+		self.global_position = Vector2(51913.0, -4325.0)
+	elif page == 17:
+		self.global_position = Vector2(55393.0, -5156.0)
+	elif page == 18:
+		self.global_position = Vector2(58911.0, -5157.0)
 	else:
-		self.global_position = Vector2(52145.0, -4316.0)
+		self.global_position = Vector2(62517.0, -4325.0)
 
 
 func _physics_process(delta: float) -> void:
@@ -167,20 +175,22 @@ func _physics_process(delta: float) -> void:
 				wall_coyote = WALL_COYOTE_TIME
 				if velocity.y > 0:
 					velocity.y = WALL_GRAVITY * delta
-				else:
+				elif velocity.y < MAXIMUM_GRAVITY:
 					velocity += gravity * delta
 			elif get_wall_normal().x < 0 and Input.is_action_pressed("right_d"):
 				look_dir_x = 1
 				wall_coyote = WALL_COYOTE_TIME
 				if velocity.y > 0:
 					velocity.y = WALL_GRAVITY * delta
-				else:
+				elif velocity.y < MAXIMUM_GRAVITY:
 					velocity += gravity * delta
 			elif velocity.y:
-				velocity += gravity * delta
+				if velocity.y < MAXIMUM_GRAVITY:
+					velocity += gravity * delta
 				wall_coyote -= delta
 		elif !is_on_floor():
-			velocity += gravity * delta
+			if velocity.y < MAXIMUM_GRAVITY:
+				velocity += gravity * delta
 			wall_coyote -= delta
 		else:
 			wall_coyote -= delta
