@@ -36,7 +36,8 @@ func _stop():
 	stop = true
 	page += 1
 	await get_tree().create_timer(3.5).timeout
-	stop = false
+	if page != 19:
+		stop = false
 
 @onready
 var map_1 = $TML_froid
@@ -53,7 +54,7 @@ func _physics_process(_delta: float) -> void:
 	if stop:
 		return
 		
-	if Input.is_action_just_pressed("turn_page_p"):
+	elif Input.is_action_just_pressed("turn_page_p"):
 		if sfx_number == 1:
 			$PageTurnSFX.play()
 		if sfx_number == 2:
