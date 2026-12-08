@@ -44,7 +44,7 @@ func _theend():
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _physics_process(_delta: float) -> void:
-	if Input.is_action_just_pressed("turn_page_p") and not fin:
+	if Input.is_action_just_pressed("turn_page_p") and not fin and not stop:
 		if recto:
 			flip_h = false
 			recto = false
